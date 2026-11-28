@@ -1,12 +1,9 @@
-# Blender 5.0.1 MTL File: '01.blend'
-# www.blender.org
+# Exported by Gskelview
 
 newmtl rockset1_0
-Ns 10.000005
-Ka 1.000000 1.000000 1.000000
-Ks 0.000000 0.000000 0.000000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 1
+Ka 1.0 1.0 1.0
+Kd 0.6 0.6 0.6
+Ks 0.0 0.0 0.0
+Ns 10.0
+illum 2
 map_Kd models/mapobjects/rocks/blockyrocks/albedo
