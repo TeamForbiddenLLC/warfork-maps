@@ -11822,7 +11822,7 @@ brushDef
 "classname" "misc_decal"
 "origin" "-1124 826 312"
 "shader" "textures/decals/frontier_firearms"
-"scale" "2.2"
+"scale" "1.8"
 "angle" "90"
 "distance" "16"
 "vertexalpha" "0.5"

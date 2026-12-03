@@ -25476,14 +25476,14 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "1056.000000 -1072.000000 592.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 }
 // entity 242
 {
 "classname" "misc_model"
 "origin" "688.000000 -735.999878 592.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "angle" "-90.000000"
 "spawnflags" "4"
 }
@@ -25491,7 +25491,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "766.694946 -995.819824 592.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "angle" "-45.000008"
 "spawnflags" "4"
 }
@@ -26247,7 +26247,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "808.000000 -1408.000244 688.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "90.000000"
 "modelscale" "0.500000"
@@ -26256,7 +26256,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "808.000000 -1664.000244 688.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "90.000000"
 "modelscale" "0.500000"
@@ -26588,7 +26588,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-1584.000122 2240.000488 136.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "-90.000000"
 "modelscale" "0.750000"
@@ -26597,7 +26597,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-1584.000122 2464.000488 136.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "-90.000000"
 "modelscale" "0.750000"
@@ -26606,7 +26606,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-1584.000122 1632.000488 136.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "-90.000000"
 "modelscale" "0.750000"
@@ -26615,7 +26615,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-1584.000122 1856.000488 136.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "-90.000000"
 "modelscale" "0.750000"
@@ -27178,7 +27178,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-2552.000732 1032.000732 300.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "-45.000008"
 "modelscale" "0.750000"
@@ -27187,7 +27187,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-1224.000732 1095.999268 256.000000"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "angle" "44.999985"
 "modelscale_vec" "0.750000 0.750000 0.706731"
@@ -27227,7 +27227,7 @@ plastic/grey50
 {
 "classname" "misc_model"
 "origin" "-2552.001221 2935.999512 343.999969"
-"model" "models/mapobjects/supports/support_triangle_dark_320.ase"
+"model" "models/mapobjects/supports/support_triangle_dark_320.obj"
 "spawnflags" "4"
 "modelscale" "0.750000"
 "angles" "0.000002 44.999985 -180.000000"

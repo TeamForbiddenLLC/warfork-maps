@@ -3571,10 +3571,10 @@ brushDef
 {
 ( -480 -1488 -48 ) ( -480 -1488 -80 ) ( -480 -544 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
 ( 96 -1896 -48 ) ( 96 -464 -48 ) ( 96 -464 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
-( 112 -1896 -48 ) ( 112 -1896 -80 ) ( -316 -1896 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
 ( -320 -464 -48 ) ( -320 -464 -80 ) ( 108 -464 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
 ( 96 -1896 -80 ) ( 96 -464 -80 ) ( -480 -464 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
-( 96 -464 -48 ) ( 96 -1896 -48 ) ( -480 -1896 -48 ) ( ( 0.01953125 0 0 ) ( 0 0.01953125 0 ) ) terrain/soilsand0104 0 0 0
+( 96 -464 -48 ) ( 96 -1896 -48 ) ( -480 -1896 -48 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) terrain/soilsand0104 0 0 0
+( 112 -1408 -48 ) ( -496 -1408 -48 ) ( 112 -1408 560 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) common/caulk 0 0 0
 }
 }
 // brush 293
@@ -5836,12 +5836,11 @@ brushDef
 {
 brushDef
 {
-( 160 -1440 224 ) ( 160 -1440 192 ) ( 160 -1408 192 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
 ( 320 -1440 192 ) ( 160 -1440 192 ) ( 160 -1440 224 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
-( 160 -1408 224 ) ( 160 -1408 192 ) ( 288 -1408 192 ) ( ( 0 -0.03125 -0 ) ( -0.0078125 0 0.7500002384 ) ) cha0s_ws/trim19 0 0 0
 ( 288 -1408 192 ) ( 160 -1408 192 ) ( 160 -1440 192 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
 ( 320 -1440 224 ) ( 160 -1440 224 ) ( 160 -1408 224 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
 ( 288 -1408 224 ) ( 288 -1408 192 ) ( 320 -1440 192 ) ( ( 0 -0.03125 0.9999995232 ) ( 0.0078124995 0 0.4999961853 ) ) cha0s_ws/trim19 0 0 0
+( 288 -1408 224 ) ( 288 -1408 256 ) ( 288 -1440 224 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) common/caulk 0 0 0
 }
 }
 // brush 482
@@ -14081,6 +14080,30 @@ brushDef
 ( 770 -1106 304 ) ( 770 -1306 304 ) ( 770 -1106 504 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) common/caulk 0 0 0
 }
 }
+// brush 1145
+{
+brushDef
+{
+( 176 -1200 64 ) ( 176 -1200 424.0079956055 ) ( 64 -1200 424.0079956055 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0.5 ) ) common/skip 0 0 0
+( 176 -1432 424.0079956055 ) ( 176 -1432 64 ) ( 64 -1432 64 ) ( ( 0.015625 0 0.5 ) ( 0 0.015625 -0.25 ) ) common/skip 0 0 0
+( 160 -1456 400 ) ( 160 -1456 208 ) ( 160 -1440 208 ) ( ( 0.015625 0 0.75 ) ( 0 0.015625 -0.25 ) ) common/skip 0 0 0
+( 304 -1440 0 ) ( 176 -1440 0 ) ( 176 -1456 0 ) ( ( 0 -0.015625 0.5 ) ( 0.015625 0 -0.75 ) ) common/skip 0 0 0
+( 304 -1456 424.0079956055 ) ( 176 -1456 424.0079956055 ) ( 176 -1440 424.0079956055 ) ( ( 0 0.03125 0 ) ( -0.03125 0 0.5 ) ) common/skip 0 0 0
+( 176 -1232 424.0079956055 ) ( 176 -1232 64 ) ( 176 -1432 64 ) ( ( 0.015625 0 -0.75 ) ( 0 0.015625 -0.25 ) ) common/hint 0 0 0
+}
+}
+// brush 1146
+{
+brushDef
+{
+( -176 -1488 -48 ) ( -176 -1488 -80 ) ( -176 -544 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
+( 32 -1896 -48 ) ( 32 -464 -48 ) ( 32 -464 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
+( 112 -1896 -48 ) ( 112 -1896 -80 ) ( -316 -1896 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.5 ) ) common/caulk 0 0 0
+( 96 -1896 -80 ) ( 96 -464 -80 ) ( -480 -464 -80 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) common/caulk 0 0 0
+( 96 -464 -48 ) ( 96 -1896 -48 ) ( -480 -1896 -48 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) terrain/soilsand0104 0 0 0
+( 112 -1408 -48 ) ( 112 -1408 560 ) ( -496 -1408 -48 ) ( ( 0.015625 0 -0 ) ( -0 0.015625 0 ) ) common/caulk 0 0 0
+}
+}
 }
 // entity 1
 {
@@ -14639,6 +14662,7 @@ brushDef
 "origin" "288 -768 184"
 }
 // entity 83
+//@$& editor_hidecolor
 {
 "classname" "misc_model"
 "origin" "64 -722 164"
@@ -17285,7 +17309,7 @@ brushDef
 // entity 93
 {
 "classname" "trigger_teleport"
-"target" "target_position2"
+"target" "misc_teleporter_dest3"
 // brush 0
 {
 brushDef
@@ -17301,15 +17325,8 @@ brushDef
 }
 // entity 94
 {
-"classname" "target_position"
-"origin" "-608 -700 432"
-"angle" "-90"
-"targetname" "target_position11"
-}
-// entity 95
-{
 "classname" "func_light"
-"vertexcolor" "#699e00"
+"vertexcolor" "0.411765 0.619608 0"
 "group" "slime"
 "type" "surface"
 "light" "350"
@@ -17331,19 +17348,19 @@ brushDef
 }
 }
 }
-// entity 96
+// entity 95
 {
 "classname" "info_player_deathmatch"
 "origin" "424 -1880 104"
 "angle" "90"
 }
-// entity 97
+// entity 96
 {
 "classname" "info_player_deathmatch"
 "origin" "936 32 36"
 "angle" "180"
 }
-// entity 98
+// entity 97
 {
 "classname" "func_group"
 "lgroup" "stupid stairs"
@@ -17840,10 +17857,10 @@ brushDef
 }
 }
 }
-// entity 99
+// entity 98
 {
 "classname" "trigger_teleport"
-"target" "target_position11"
+"target" "misc_teleporter_dest1"
 // brush 0
 {
 brushDef
@@ -17857,7 +17874,7 @@ brushDef
 }
 }
 }
-// entity 100
+// entity 99
 {
 "classname" "light"
 "origin" "-488 -140 440"
@@ -17867,12 +17884,12 @@ brushDef
 "fadeout" "0.5"
 "color" "#8edafa"
 }
-// entity 101
+// entity 100
 {
 "classname" "item_armor_ra"
 "origin" "288 -288 200"
 }
-// entity 102
+// entity 101
 {
 "classname" "func_group"
 "group" "tele corner"
@@ -18000,7 +18017,7 @@ brushDef
 }
 }
 }
-// entity 103
+// entity 102
 {
 "classname" "func_group"
 "group" "tele corner"
@@ -18017,7 +18034,7 @@ brushDef
 }
 }
 }
-// entity 104
+// entity 103
 {
 "classname" "func_group"
 "group" "tele corner"
@@ -18036,14 +18053,14 @@ brushDef
 }
 }
 }
-// entity 105
+// entity 104
 {
 "classname" "misc_teleporter_dest"
 "origin" "784 -1520 472"
 "angle" "135"
 "targetname" "misc_teleporter_dest2"
 }
-// entity 106
+// entity 105
 {
 "classname" "trigger_teleport"
 "target" "misc_teleporter_dest2"
@@ -18060,38 +18077,38 @@ brushDef
 }
 }
 }
-// entity 107
+// entity 106
 {
 "classname" "misc_teleporter_dest"
 "origin" "-188 168 332"
-"targetname" "target_position2"
+"targetname" "misc_teleporter_dest3"
 }
-// entity 108
+// entity 107
 {
 "classname" "item_health_medium"
 "origin" "132 -1128 176"
 }
-// entity 109
+// entity 108
 {
 "classname" "item_health_small"
 "origin" "104 168 332"
 }
-// entity 110
+// entity 109
 {
 "classname" "item_health_small"
 "origin" "164 168 332"
 }
-// entity 111
+// entity 110
 {
 "classname" "item_health_small"
 "origin" "292 168 332"
 }
-// entity 112
+// entity 111
 {
 "classname" "item_health_small"
 "origin" "232 168 332"
 }
-// entity 113
+// entity 112
 {
 "classname" "func_group"
 "group" "water_stairs_36"
@@ -18192,7 +18209,7 @@ brushDef
 }
 }
 }
-// entity 114
+// entity 113
 {
 "classname" "misc_model"
 "origin" "704 -1456 627.5"
@@ -18201,14 +18218,14 @@ brushDef
 "angles" "90.000000 0.000000 179.999985"
 "modelscale" "0.8"
 }
-// entity 115
+// entity 114
 {
 "classname" "light"
 "origin" "704 -1456 560"
 "light" "20"
 "_color" "0.8 0.9 1.0"
 }
-// entity 116
+// entity 115
 {
 "classname" "light"
 "origin" "704 -1456 624"
@@ -18216,13 +18233,13 @@ brushDef
 "target" "target_position3"
 "radius" "100"
 }
-// entity 117
+// entity 116
 {
 "classname" "target_position"
 "origin" "704 -1456 584"
 "targetname" "target_position3"
 }
-// entity 118
+// entity 117
 {
 "classname" "misc_model"
 "origin" "286.354 -286.323 379.901"
@@ -18236,7 +18253,7 @@ brushDef
 "backsplash" "0.0"
 "haloscale" "0.65"
 }
-// entity 119
+// entity 118
 {
 "classname" "misc_model"
 "origin" "316.704 -258.096 592"
@@ -18247,9 +18264,9 @@ brushDef
 "maxsamplesize" "3"
 "vertexalpha" "1.0"
 "vertexcolor_pinnk" "#ff66e3"
-"vertexcolor" "#98e302"
+"vertexcolor" "0.596078 0.890196 0.00784314"
 }
-// entity 120
+// entity 119
 {
 "classname" "misc_model"
 "origin" "-624 -1215.96 367.961"
@@ -18263,7 +18280,7 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 121
+// entity 120
 {
 "classname" "misc_model"
 "origin" "-624 -879.96 367.961"
@@ -18277,7 +18294,7 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 122
+// entity 121
 {
 "classname" "misc_model"
 "origin" "-351.96 -1440 367.961"
@@ -18291,7 +18308,7 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 123
+// entity 122
 {
 "classname" "misc_model"
 "origin" "304.04 -1776 415.961"
@@ -18302,7 +18319,7 @@ brushDef
 "radius" "150"
 "softness" "40"
 }
-// entity 124
+// entity 123
 {
 "classname" "misc_model"
 "origin" "44.0081 -1324.11 649.979"
@@ -18313,7 +18330,7 @@ brushDef
 "light" "30"
 "radius" "100"
 }
-// entity 125
+// entity 124
 {
 "classname" "misc_model"
 "origin" "-148 -1408.11 650.229"
@@ -18324,7 +18341,7 @@ brushDef
 "light" "30"
 "radius" "100"
 }
-// entity 126
+// entity 125
 {
 "classname" "misc_model"
 "origin" "-348 -1408.11 650.229"
@@ -18335,49 +18352,49 @@ brushDef
 "light" "30"
 "radius" "100"
 }
-// entity 127
+// entity 126
 {
 "classname" "ammo_riotgun"
 "origin" "200 -768 472"
 }
-// entity 128
+// entity 127
 {
 "classname" "ammo_rocketlauncher"
 "origin" "272 -304 16"
 }
-// entity 129
+// entity 128
 {
 "classname" "item_armor_shard"
 "origin" "-592 -1524 184"
 }
-// entity 130
+// entity 129
 {
 "classname" "item_armor_shard"
 "origin" "-660 -1460 184"
 }
-// entity 131
+// entity 130
 {
 "classname" "item_armor_shard"
 "origin" "-692 -1428 184"
 }
-// entity 132
+// entity 131
 {
 "classname" "item_armor_shard"
 "origin" "-628 -1492 184"
 }
-// entity 133
+// entity 132
 {
 "classname" "item_health_medium"
 "origin" "-480 -336 192"
 }
-// entity 134
+// entity 133
 {
 "classname" "item_health_ultra"
 "angle" "360"
 "origin" "-144 -720 -16"
 "notduel" "1"
 }
-// entity 135
+// entity 134
 {
 "classname" "func_group"
 "group" "decal scratches"
@@ -18395,7 +18412,7 @@ brushDef
 }
 }
 }
-// entity 136
+// entity 135
 {
 "classname" "func_group"
 "group" "decal scratches"
@@ -18413,7 +18430,7 @@ brushDef
 }
 }
 }
-// entity 137
+// entity 136
 {
 "classname" "func_group"
 "group" "decal scratches"
@@ -18431,7 +18448,7 @@ brushDef
 }
 }
 }
-// entity 138
+// entity 137
 {
 "classname" "misc_model"
 "origin" "576 -671.96 351.961"
@@ -18446,7 +18463,7 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 139
+// entity 138
 {
 "classname" "misc_model"
 "origin" "576 -879.96 351.961"
@@ -18461,7 +18478,7 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 140
+// entity 139
 {
 "classname" "misc_model"
 "origin" "624 -1023.96 351.961"
@@ -18476,22 +18493,22 @@ brushDef
 "radius" "200"
 "softness" "50"
 }
-// entity 141
+// entity 140
 {
 "classname" "item_health_medium"
 "origin" "520 -8 8"
 }
-// entity 142
+// entity 141
 {
 "classname" "item_health_medium"
 "origin" "568 -56 8"
 }
-// entity 143
+// entity 142
 {
 "classname" "item_armor_ya"
 "origin" "-272 -1808 192"
 }
-// entity 144
+// entity 143
 {
 "classname" "func_group"
 // brush 0
@@ -18670,7 +18687,7 @@ brushDef
 }
 }
 }
-// entity 145
+// entity 144
 {
 "classname" "misc_model"
 "origin" "-127.96 -1796 319.961"
@@ -18681,7 +18698,7 @@ brushDef
 "radius" "150"
 "softness" "40"
 }
-// entity 146
+// entity 145
 {
 "classname" "misc_decal"
 "origin" "288 -288 168"
@@ -18691,7 +18708,7 @@ brushDef
 "scale" "0.80"
 "vertexalpha" "0.75"
 }
-// entity 147
+// entity 146
 {
 "classname" "func_group"
 "group" "tele corner"
@@ -18732,7 +18749,7 @@ brushDef
 }
 }
 }
-// entity 148
+// entity 147
 {
 "classname" "misc_model"
 "origin" "-403.96 -816 143.961"
@@ -18745,33 +18762,33 @@ brushDef
 "attenuation" "standard"
 "softness" "50"
 }
-// entity 149
+// entity 148
 {
 "classname" "weapon_lasergun"
 "origin" "576 -672 464"
 }
-// entity 150
+// entity 149
 {
 "classname" "weapon_riotgun"
 "origin" "424 -1792 96"
 }
-// entity 151
+// entity 150
 {
 "classname" "item_health_medium"
 "origin" "80 -1344 456"
 }
-// entity 152
+// entity 151
 {
 "classname" "weapon_plasmagun"
 "origin" "-608 -640 176"
 }
-// entity 153
+// entity 152
 {
 "classname" "weapon_rocketlauncher"
 "origin" "-72 -1208 -32"
 "angle" "90"
 }
-// entity 154
+// entity 153
 {
 "classname" "func_group"
 "group" "pipes GA"
@@ -18897,7 +18914,7 @@ exwsw/eX_surf_metallightgrey
 }
 }
 }
-// entity 155
+// entity 154
 {
 "classname" "misc_model"
 "origin" "132 -444 -19.6814"
@@ -18906,7 +18923,7 @@ exwsw/eX_surf_metallightgrey
 "collisiontype" "none"
 "modelscale" "1.0"
 }
-// entity 156
+// entity 155
 {
 "classname" "func_group"
 "group" "corner_plat_1"
@@ -18938,7 +18955,7 @@ lights/blacktrim01
 }
 }
 }
-// entity 157
+// entity 156
 {
 "classname" "misc_model"
 "origin" "-220 168 312"
@@ -18946,7 +18963,7 @@ lights/blacktrim01
 "angle" "90"
 "collisiontype" "none"
 }
-// entity 158
+// entity 157
 {
 "classname" "misc_decal"
 "origin" "304 -1904 392"
@@ -18955,7 +18972,7 @@ lights/blacktrim01
 "vertexcolor" "#520048"
 "scale" "1.25"
 }
-// entity 159
+// entity 158
 {
 "classname" "misc_decal"
 "origin" "304 -1888 472"
@@ -18964,35 +18981,35 @@ lights/blacktrim01
 "vertexcolor" "#520048"
 "scale" "0.25"
 }
-// entity 160
+// entity 159
 {
 "classname" "misc_model"
 "origin" "-458 -816 -38"
 "model" "models/mapobjects/teleporter/teleporter_01_b.obj"
 "angle" "90"
 }
-// entity 161
+// entity 160
 {
 "classname" "misc_decal"
 "origin" "680 -1768 168"
 "shader" "textures/decals/decal_telesign_right"
 "scale" "0.35"
 }
-// entity 162
+// entity 161
 {
 "classname" "misc_decal"
 "origin" "680 -1856 168"
 "shader" "textures/decals/sign_warning01"
 "scale" "0.9"
 }
-// entity 163
+// entity 162
 {
 "classname" "misc_model"
 "origin" "608 -1800 80"
 "model" "models/mapobjects/teleporter/teleporter_01_a.obj"
 "angle" "-90"
 }
-// entity 164
+// entity 163
 {
 "classname" "misc_decal"
 "origin" "544 -1760 88"
@@ -19002,7 +19019,7 @@ lights/blacktrim01
 "decalgroup" "south_tele"
 "scale" "0.5"
 }
-// entity 165
+// entity 164
 {
 "classname" "func_group"
 "decalgroup" "south_tele"
@@ -19019,7 +19036,7 @@ brushDef
 }
 }
 }
-// entity 166
+// entity 165
 {
 "classname" "light"
 "origin" "612 -1804 144"
@@ -19029,7 +19046,7 @@ brushDef
 "fadeout" "0.75"
 "color" "#19baff"
 }
-// entity 167
+// entity 166
 {
 "classname" "misc_decal"
 "origin" "544 -1888 88"
@@ -19039,7 +19056,7 @@ brushDef
 "decalgroup" "south_tele"
 "scale" "0.5"
 }
-// entity 168
+// entity 167
 {
 "classname" "func_group"
 "vertexcolor" "#699e00"
@@ -19057,7 +19074,7 @@ brushDef
 }
 }
 }
-// entity 169
+// entity 168
 {
 "classname" "misc_decal"
 "origin" "-488 -1344 256"
@@ -19069,13 +19086,13 @@ brushDef
 "distance" "128"
 "rotate" "-110"
 }
-// entity 170
+// entity 169
 {
 "classname" "info_player_deathmatch"
 "origin" "608 -1376 480"
 "angle" "180"
 }
-// entity 171
+// entity 170
 {
 "classname" "misc_decal"
 "origin" "344 -664 256"
@@ -19083,11 +19100,11 @@ brushDef
 "shader" "textures/decals/decal_danger"
 "scale" "0.6"
 }
-// entity 172
+// entity 171
 {
 "classname" "func_group"
 "group" "pivot_big_round"
-"vertexcolor" "#699e00"
+"vertexcolor" "0.411765 0.619608 0"
 "decalgroup" "teamzissou"
 // brush 0
 {
@@ -19111,7 +19128,7 @@ decals/paint_line
 }
 }
 }
-// entity 173
+// entity 172
 {
 "classname" "misc_decal"
 "origin" "-124 308 384"
@@ -19119,7 +19136,7 @@ decals/paint_line
 "scale" "0.6"
 "angle" "90"
 }
-// entity 174
+// entity 173
 {
 "classname" "func_group"
 "group" "plat floor"
@@ -19190,7 +19207,7 @@ brushDef
 }
 }
 }
-// entity 175
+// entity 174
 {
 "classname" "light"
 "origin" "-220 172 360"
@@ -19200,7 +19217,7 @@ brushDef
 "fadeout" "0.75"
 "color" "#19baff"
 }
-// entity 176
+// entity 175
 {
 "classname" "func_light"
 "type" "surface"
@@ -19217,7 +19234,7 @@ brushDef
 }
 }
 }
-// entity 177
+// entity 176
 {
 "classname" "misc_model"
 "origin" "124.008 -1120.11 649.979"
@@ -19228,7 +19245,7 @@ brushDef
 "light" "30"
 "radius" "100"
 }
-// entity 178
+// entity 177
 {
 "classname" "func_light"
 "type" "surface"
@@ -19258,7 +19275,7 @@ brushDef
 }
 }
 }
-// entity 179
+// entity 178
 {
 "classname" "func_group"
 "chamfer_concavewidth" "4"
@@ -19299,7 +19316,7 @@ brushDef
 }
 }
 }
-// entity 180
+// entity 179
 {
 "classname" "light"
 "origin" "64 -724 184"
@@ -19309,7 +19326,7 @@ brushDef
 "fadeout" "0.65"
 "color" "#699e00"
 }
-// entity 181
+// entity 180
 {
 "classname" "light"
 "origin" "-152.000000 -416.000000 472.000000"
@@ -19320,7 +19337,7 @@ brushDef
 "backsplash" "0"
 "cutoff" "1"
 }
-// entity 182
+// entity 181
 {
 "classname" "func_group"
 // brush 0
@@ -19628,10 +19645,10 @@ brushDef
 }
 }
 }
-// entity 183
+// entity 182
 {
 "classname" "func_group"
-"vertexcolor" "#eb42aa"
+"vertexcolor" "0.921569 0.258824 0.666667"
 "group" "color pink"
 // brush 0
 {
@@ -19694,7 +19711,7 @@ brushDef
 }
 }
 }
-// entity 184
+// entity 183
 {
 "classname" "misc_decal"
 "origin" "268 -768 608"
@@ -19702,7 +19719,7 @@ brushDef
 "shader" "textures/decals/01"
 "scale" "0.6"
 }
-// entity 185
+// entity 184
 {
 "classname" "func_static"
 // brush 0
@@ -20051,7 +20068,7 @@ brushDef
 }
 }
 }
-// entity 186
+// entity 185
 {
 "classname" "light"
 "origin" "288 -288 336"
@@ -20062,7 +20079,7 @@ brushDef
 "grid_ambientscale" "0.0"
 "grid_directscale" "0.0"
 }
-// entity 187
+// entity 186
 {
 "classname" "func_light"
 "type" "spot"
@@ -20358,7 +20375,7 @@ brushDef
 }
 }
 }
-// entity 188
+// entity 187
 {
 "classname" "func_trisoup"
 "group" "corner_plat_3"
@@ -20572,7 +20589,7 @@ concrete/concretebunker0068
 }
 }
 }
-// entity 189
+// entity 188
 {
 "classname" "func_trisoup"
 "subdivisions" "12"
@@ -20703,11 +20720,11 @@ pipes/tubes1
 }
 }
 }
-// entity 190
+// entity 189
 {
 "classname" "func_trisoup"
 "group" "pivot_big_round_plat"
-"vertexcolor" "#699e00"
+"vertexcolor" "0.411765 0.619608 0"
 "subdivisions" "8"
 // brush 0
 {
@@ -20815,7 +20832,7 @@ decals/paint_line
 }
 }
 }
-// entity 191
+// entity 190
 {
 "classname" "func_trisoup"
 "group" "pivot_big_round"
@@ -20905,11 +20922,11 @@ bricks/bricks_05_black
 }
 }
 }
-// entity 192
+// entity 191
 {
 "classname" "func_trisoup"
 "group" "pivot_half"
-"vertexcolor" "#699e00"
+"vertexcolor" "0.411765 0.619608 0"
 "subdivisions" "8"
 // brush 0
 {
@@ -20989,10 +21006,10 @@ decals/paint_line
 }
 }
 }
-// entity 193
+// entity 192
 {
 "classname" "func_trisoup"
-"vertexcolor" "#a7f707"
+"vertexcolor" "0.654902 0.968627 0.027451"
 "group" "decals colored green"
 "subdivisions" "8"
 // brush 0
@@ -21284,7 +21301,7 @@ brushDef
 }
 }
 }
-// entity 194
+// entity 193
 {
 "classname" "func_trisoup"
 "shadeangle" "180"
@@ -21323,7 +21340,7 @@ brushDef
 }
 }
 }
-// entity 195
+// entity 194
 {
 "classname" "func_light"
 "type" "surface"
@@ -21482,7 +21499,7 @@ brushDef
 }
 }
 }
-// entity 196
+// entity 195
 {
 "classname" "func_trisoup"
 "subdivisions" "14"
@@ -21604,7 +21621,7 @@ concrete/concreteclean
 }
 }
 }
-// entity 197
+// entity 196
 {
 "classname" "func_group"
 // brush 0
@@ -21716,7 +21733,7 @@ brushDef
 }
 }
 }
-// entity 198
+// entity 197
 {
 "classname" "misc_text_decal"
 "origin" "-8 -444 176"
@@ -21729,7 +21746,7 @@ brushDef
 "angles" "90 0 45"
 "vertexcolor" "#a7f707"
 }
-// entity 199
+// entity 198
 {
 "classname" "misc_text_decal"
 "origin" "-70 -616 180"
@@ -21742,7 +21759,7 @@ brushDef
 "angles" "0 -90 -90"
 "vertexcolor" "#a7f707"
 }
-// entity 200
+// entity 199
 {
 "classname" "misc_text_decal"
 "origin" "349 -173 -4"
@@ -21756,7 +21773,7 @@ brushDef
 "vertexcolor" "#a7f707"
 "decalgroup" "tele1"
 }
-// entity 201
+// entity 200
 {
 "classname" "misc_text_decal"
 "origin" "130 -499 -4"
@@ -21770,7 +21787,7 @@ brushDef
 "vertexcolor" "#a7f707"
 "decalgroup" "tele1"
 }
-// entity 202
+// entity 201
 {
 "classname" "func_trisoup"
 "decalgroup" "tele1"
@@ -21789,7 +21806,7 @@ brushDef
 }
 }
 }
-// entity 203
+// entity 202
 {
 "classname" "func_light"
 "type" "surface"
@@ -21839,7 +21856,7 @@ decals/lights/decal_blacktrim02_1000
 }
 }
 }
-// entity 204
+// entity 203
 {
 "classname" "func_trisoup"
 "subdivisions" "12"
@@ -22023,7 +22040,7 @@ pipes/darkpipe_hazelh
 }
 }
 }
-// entity 205
+// entity 204
 {
 "classname" "func_group"
 // brush 0
@@ -22063,7 +22080,7 @@ brushDef
 }
 }
 }
-// entity 206
+// entity 205
 {
 "classname" "misc_model"
 "origin" "224 -672 628"
@@ -22071,7 +22088,7 @@ brushDef
 "modelscale" "18"
 "angles" "0 0 180"
 }
-// entity 207
+// entity 206
 {
 "classname" "misc_model"
 "origin" "-96 -352 628"
@@ -22079,7 +22096,7 @@ brushDef
 "modelscale" "18"
 "angles" "0 -90 180"
 }
-// entity 208
+// entity 207
 {
 "classname" "misc_text_decal"
 "origin" "418 -146 136"
@@ -22089,7 +22106,7 @@ brushDef
 "height" "20"
 "vertexalpha" "1.0"
 }
-// entity 209
+// entity 208
 {
 "classname" "misc_model"
 "origin" "215.084 -634.031 527.277"
@@ -22099,7 +22116,7 @@ brushDef
 "vertexcolor" "0.168627 0.219608 0.439216"
 "modelscale" "0.9"
 }
-// entity 210
+// entity 209
 {
 "classname" "misc_model"
 "origin" "280.306 -626.031 422.375"
@@ -22107,7 +22124,7 @@ brushDef
 "angles" "90 0 0"
 "modelscale_vec" "2.5 1 1"
 }
-// entity 211
+// entity 210
 {
 "classname" "misc_text_decal"
 "origin" "318 -352 588"
@@ -22121,7 +22138,7 @@ brushDef
 "vertexcolor" "#ff6bcb"
 "_color" "1 0.419608 0.796078"
 }
-// entity 212
+// entity 211
 {
 "classname" "misc_text_decal"
 "origin" "286 -380 524"
@@ -22135,10 +22152,10 @@ brushDef
 "vertexcolor" "#ff6bcb"
 "_color" "1 0.419608 0.796078"
 }
-// entity 213
+// entity 212
 {
 "classname" "func_trisoup"
-"vertexcolor" "#bb5693"
+"vertexcolor" "0.733333 0.337255 0.576471"
 "gouop" "pink_pipe"
 "_color" "0.364706 0.796078 0.67451"
 "vertexalpha" "0.65"
@@ -22166,7 +22183,7 @@ pipes/o2pipe_vcolor
 }
 }
 }
-// entity 214
+// entity 213
 {
 "classname" "misc_text_decal"
 "origin" "202 -266 438"
@@ -22180,7 +22197,7 @@ pipes/o2pipe_vcolor
 "vertexcolor" "0.2 0.176471 0.207843"
 "_color" "0.2 0.176471 0.207843"
 }
-// entity 215
+// entity 214
 {
 "classname" "misc_text_decal"
 "origin" "220 -250 389"
@@ -22194,7 +22211,7 @@ pipes/o2pipe_vcolor
 "vertexcolor" "#ff6bcb"
 "_color" "1 0.419608 0.796078"
 }
-// entity 216
+// entity 215
 {
 "classname" "misc_text_decal"
 "origin" "220 -250 528"
@@ -22208,7 +22225,7 @@ pipes/o2pipe_vcolor
 "vertexcolor" "#ff6bcb"
 "_color" "1 0.419608 0.796078"
 }
-// entity 217
+// entity 216
 {
 "classname" "misc_decal"
 "origin" "288 -288 184"
@@ -22219,7 +22236,7 @@ pipes/o2pipe_vcolor
 "decalgroup" "plat floor"
 "vertexalpha" "0.5"
 }
-// entity 218
+// entity 217
 {
 "classname" "misc_model"
 "origin" "669.873 -1172 32.5131"
@@ -22227,7 +22244,7 @@ pipes/o2pipe_vcolor
 "collisiontype" "none"
 "angles" "-36.092 0 0"
 }
-// entity 219
+// entity 218
 {
 "classname" "misc_model"
 "origin" "705.387 -1172.71 99.269"
@@ -22235,7 +22252,7 @@ pipes/o2pipe_vcolor
 "angles" "49.044 4.85865 29.1102"
 "collisiontype" "none"
 }
-// entity 220
+// entity 219
 {
 "classname" "misc_model"
 "origin" "694 -1243.11 116.107"
@@ -22243,11 +22260,18 @@ pipes/o2pipe_vcolor
 "angles" "0 0 33.9908"
 "collisiontype" "none"
 }
-// entity 221
+// entity 220
 {
 "classname" "misc_model"
 "origin" "689.858 -1220 60.3507"
 "model" "models/mapobjects/industrial/propanebottlebig.obj"
 "angles" "-51.9682 0 0"
 "collisiontype" "none"
+}
+// entity 221
+{
+"classname" "misc_teleporter_dest"
+"origin" "-608 -700 424"
+"angle" "-90"
+"targetname" "misc_teleporter_dest1"
 }
