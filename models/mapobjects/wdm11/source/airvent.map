@@ -1,6 +1,6 @@
 // Entity 0
 {
-"chamfer_convexwidth" "1.5"
+"bevel_convexwidth" "1.5"
 "classname" "worldspawn"
 {
 brushDef

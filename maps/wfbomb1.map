@@ -31303,8 +31303,8 @@ brushDef
 "debris2" "models/objects/debris/debris5.md3"
 "targetname" "smallexplosions_a"
 "dmg" "1100"
-"chamfer_convexwidth" "0"
-"chamfer_concavewidth" "0"
+"bevel_convexwidth" "0"
+"bevel_concavewidth" "0"
 // brush 0
 {
 brushDef
@@ -33405,8 +33405,8 @@ exwsw/eX_trim_support_03_thin
 "dmg" "1100"
 "delay" "0.62"
 "targetname" "smallexplosions_b"
-"chamfer_convexwidth" "0"
-"chamfer_concavewidth" "0"
+"bevel_convexwidth" "0"
+"bevel_concavewidth" "0"
 // brush 0
 {
 brushDef
@@ -39409,8 +39409,8 @@ brushDef
 // entity 515
 {
 "classname" "func_group"
-"chamfer_concavewidth" "0"
-"chamfer_convexwidth" "0"
+"bevel_concavewidth" "0"
+"bevel_convexwidth" "0"
 // brush 0
 {
 brushDef
@@ -42979,8 +42979,8 @@ brushDef
 "classname" "func_group"
 "collisiontype" "none"
 "group" "stairsprefab2"
-"chamfer_convexwidth" "1.75"
-"chamfer_concavewidth" "0"
+"bevel_convexwidth" "1.75"
+"bevel_concavewidth" "0"
 // brush 0
 {
 brushDef
@@ -44520,7 +44520,7 @@ brushDef
 "classname" "func_group"
 "collisiontype" "none"
 "group" "stairsprefab"
-"chamfer_concavewidth" "0"
+"bevel_concavewidth" "0"
 // brush 0
 {
 brushDef

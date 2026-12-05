@@ -22556,7 +22556,7 @@ brushDef
 // entity 503
 {
 "classname" "func_group"
-"chamfer_convexwidth" "2"
+"bevel_convexwidth" "2"
 "collisiontype" "none"
 // brush 0
 {
@@ -23390,7 +23390,7 @@ brushDef
 // entity 504
 {
 "classname" "func_group"
-"chamfer_convexwidth" "2"
+"bevel_convexwidth" "2"
 "collisiontype" "none"
 // brush 0
 {
@@ -23743,8 +23743,8 @@ brushDef
 // entity 505
 {
 "classname" "func_group"
-"chamfer_concavewidth" "5"
-"chamfer_convexwidth" "2.2"
+"bevel_concavewidth" "5"
+"bevel_convexwidth" "2.2"
 "targetname" "func_group1"
 // brush 0
 {
@@ -29117,7 +29117,7 @@ brushDef
 // entity 609
 {
 "classname" "func_group"
-"chamfer_convexwidth" "0"
+"bevel_convexwidth" "0"
 "samplesize" "8"
 "smooth" "4"
 // brush 0

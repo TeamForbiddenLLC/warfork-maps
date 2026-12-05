@@ -387,7 +387,7 @@ brushDef
 }
 // Entity 2
 {
-"chamfer_convexwidth" "2"
+"bevel_convexwidth" "2"
 "classname" "func_group"
 {
 brushDef

@@ -19278,7 +19278,7 @@ brushDef
 // entity 178
 {
 "classname" "func_group"
-"chamfer_concavewidth" "4"
+"bevel_concavewidth" "4"
 // brush 0
 {
 brushDef

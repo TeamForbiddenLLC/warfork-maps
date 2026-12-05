@@ -12897,7 +12897,7 @@ brushDef
 {
 "classname" "func_group"
 "chamfer_concavewidth3" "3"
-"chamfer_convexwidth" "4"
+"bevel_convexwidth" "4"
 // brush 0
 {
 brushDef
@@ -19838,7 +19838,7 @@ brushDef
 {
 "classname" "func_group"
 "chamfer_concavewidth3" "3"
-"chamfer_convexwidth" "4"
+"bevel_convexwidth" "4"
 // brush 0
 {
 brushDef
@@ -20354,7 +20354,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1034.9 -598.87 176"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-60"
 "modelscale" "1.5"
 }
@@ -20362,7 +20362,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1045.76 -608.691 208"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-35.9875"
 "modelscale" "1.5"
 }
@@ -20370,7 +20370,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1076.65 -643.603 176"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-75"
 "modelscale" "2"
 }
@@ -20378,7 +20378,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1077.89 -640.842 247.509"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "1.7"
 "angles" "-68.9094 89.007 -135.993"
 }
@@ -20386,7 +20386,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1081.32 -706.143 180.931"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "2.5"
 "angles" "-12.9525 -120.867 7.63085"
 }
@@ -20394,7 +20394,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1088.01 -693.573 256.863"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "2.5"
 "angles" "61.3591 -114.787 9.17231"
 }
@@ -20402,14 +20402,14 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "1025.29 -580.313 248"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-51.0265"
 }
 // entity 171
 {
 "classname" "misc_model"
 "origin" "994.9 -550.87 152"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-60"
 "modelscale" "1.5"
 }
@@ -20417,7 +20417,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "969.29 -524.313 176"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angle" "-51.0265"
 }
 // entity 173
@@ -20433,7 +20433,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-180.141 563.421 192.372"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "5.37351 78.8833 7.12314"
 "modelscale_vec" "-1.18371 0.632665 1.1813"
 }
@@ -20441,7 +20441,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-178.797 535.897 25.6992"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "-0.176928 88.8897 -2.59972"
 "modelscale_vec" "-1.08236 0.352662 0.986985"
 }
@@ -20449,7 +20449,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-186.396 501.472 159.163"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "1.2"
 "angles" "5.78993 99.0188 2.44658"
 }
@@ -20457,7 +20457,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-167.905 473.022 199.081"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "0.892551 95.124 -4.64696"
 "modelscale_vec" "0.843119 0.28291 0.787008"
 }
@@ -20465,7 +20465,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-184.349 533.683 52.5004"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "5.71678 92.0735 8.18096"
 "modelscale_vec" "1.4895 0.706344 1.47633"
 }
@@ -20473,21 +20473,21 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-184.352 506.787 19.7533"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "5.84712 99.0736 12.0059"
 }
 // entity 180
 {
 "classname" "misc_model"
 "origin" "-184.655 492.117 76.7633"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "4.47166 94.0822 16.1668"
 }
 // entity 181
 {
 "classname" "misc_model"
 "origin" "-193.677 536.658 117.612"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "1.5"
 "angles" "7.82472 80.4378 20.585"
 }
@@ -20511,14 +20511,14 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-155.939 441.073 74.2533"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "31.9854 137.145 5.40702"
 }
 // entity 185
 {
 "classname" "misc_model"
 "origin" "-163.328 449.189 46.2139"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "1.5"
 "angles" "19.8908 118.686 -7.62305"
 }
@@ -20526,7 +20526,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-179.808 592.289 54.31"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "modelscale" "1.5"
 "angles" "7.26599 75.3102 14.108"
 }
@@ -20534,7 +20534,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-173.902 587.965 18.7434"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "-7.8203 67.2814 -1.75261"
 "modelscale_vec" "-1.5 1.5 1.5"
 }
@@ -20557,7 +20557,7 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-160.89 615.254 46.1608"
-"model" "models/mapobjects/nateleaf1/nateivy1.md3"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "angles" "-20.6783 77.1431 -0.540196"
 }
 // entity 191

@@ -3,7 +3,7 @@ illum 2
 Kd 0.00 0.00 0.00
 Ka 1.00 1.00 1.00
 Tf 1.00 1.00 1.00
-map_Kd ivyleaf.tga
+map_Kd models/mapobjects/nateleaf1/ivyleaf
 Ni 1.50
 Ks 0.00 0.00 0.00
 Ns 10.00

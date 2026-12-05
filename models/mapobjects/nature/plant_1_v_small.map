@@ -256,7 +256,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "26.224155 0.000012 0.000004"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-81.517883 5.999939 -133.172882"
 }
 // entity 2
@@ -265,7 +265,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "19.183380 179.999969 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-70.414856 6.000000 -94.503845"
 }
 // entity 3
@@ -274,7 +274,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-5.314779 0.000038 0.000019"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-52.089508 6.000061 -91.646820"
 }
 // entity 4
@@ -283,7 +283,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "5.314939 179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-34.769318 5.999962 -61.914612"
 }
 // entity 5
@@ -292,7 +292,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "11.776442 0.000031 0.000022"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-16.162170 6.000053 -66.160461"
 }
 // entity 6
@@ -301,7 +301,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-11.776329 179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "9.131409 5.999962 -42.831726"
 }
 // entity 7
@@ -310,7 +310,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-11.776329 179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "25.090729 5.999969 -34.750610"
 }
 // entity 8
@@ -319,7 +319,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-57.395569 179.999939 -179.999969"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "48.763885 6.000008 -34.868958"
 }
 // entity 9
@@ -328,7 +328,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-70.895355 0.000153 -0.000099"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "64.358780 5.999886 -42.690063"
 }
 // entity 10
@@ -337,7 +337,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "70.895294 179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "59.035995 5.999939 -47.898804"
 }
 // entity 11
@@ -346,7 +346,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-58.197086 0.000010 0.000047"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-1.750305 6.000084 -48.797485"
 }
 // entity 12
@@ -355,7 +355,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "58.197140 -179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-15.006714 5.999931 -17.044128"
 }
 // entity 13
@@ -364,7 +364,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-44.328766 0.000010 0.000030"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-2.566650 6.000084 -3.288391"
 }
 // entity 14
@@ -373,7 +373,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "44.328796 -179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-7.825714 5.999939 30.716614"
 }
 // entity 15
@@ -382,7 +382,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-27.237417 0.000028 0.000022"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "9.304901 6.000076 39.130859"
 }
 // entity 16
@@ -391,7 +391,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "27.237524 179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "14.272034 5.999947 73.179810"
 }
 // entity 17
@@ -400,7 +400,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-27.237417 0.000028 0.000022"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "3.531830 6.000084 52.497559"
 }
 // entity 18
@@ -409,7 +409,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-27.237417 0.000028 0.000022"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-6.884064 6.000076 62.063782"
 }
 // entity 19
@@ -418,7 +418,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-27.237417 0.000028 0.000022"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-20.114166 6.000084 71.910706"
 }
 // entity 20
@@ -427,7 +427,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "27.237492 -179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "-36.529602 6.000084 85.536072"
 }
 // entity 21
@@ -436,7 +436,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "27.237524 179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "21.585266 5.999954 89.505066"
 }
 // entity 22
@@ -445,7 +445,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-18.381723 -179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "40.053558 5.999977 104.315796"
 }
 // entity 23
@@ -454,7 +454,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-70.090820 -179.999985 -179.999954"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "57.094208 5.999916 108.055908"
 }
 // entity 24
@@ -463,7 +463,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "70.090843 0.000030 0.000031"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "56.237427 5.999962 100.658020"
 }
 // entity 25
@@ -472,7 +472,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "13.124679 179.999924 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "64.638748 5.999977 -25.607788"
 }
 // entity 26
@@ -481,7 +481,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-32.494534 -179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "86.160980 5.999992 -15.747559"
 }
 // entity 27
@@ -490,7 +490,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-84.203667 179.999741 -179.999695"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "103.599350 5.999878 -16.275269"
 }
 // entity 28
@@ -499,7 +499,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-37.114201 0.000046 0.000006"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "110.302368 6.000130 -12.647339"
 }
 // entity 29
@@ -508,7 +508,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "37.114201 179.999969 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "109.355576 5.999916 21.748901"
 }
 // entity 30
@@ -517,7 +517,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-23.245802 0.000013 0.000019"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "125.911102 6.000130 30.109009"
 }
 // entity 31
@@ -526,7 +526,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "23.245827 179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "133.236420 5.999947 63.729492"
 }
 // entity 32
@@ -535,7 +535,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-6.154318 0.000017 0.000018"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "152.247025 6.000107 65.418274"
 }
 // entity 33
@@ -544,7 +544,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "6.154343 -179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "169.129822 6.000008 95.401123"
 }
 // entity 34
@@ -553,7 +553,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-6.154318 0.000017 0.000018"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "151.668671 6.000084 79.966919"
 }
 // entity 35
@@ -562,7 +562,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-6.154318 0.000017 0.000018"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "145.391296 6.000069 92.639526"
 }
 // entity 36
@@ -571,7 +571,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-6.154318 0.000017 0.000018"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "136.588806 6.000069 106.586426"
 }
 // entity 37
@@ -580,7 +580,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "6.154543 -179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "126.173630 6.000099 125.204773"
 }
 // entity 38
@@ -589,7 +589,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "6.154343 -179.999985 179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "181.825958 6.000008 108.003113"
 }
 // entity 39
@@ -598,7 +598,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-39.464687 179.999985 -179.999985"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "204.385620 5.999985 115.178833"
 }
 // entity 40
@@ -607,7 +607,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "-88.826134 0.001128 -0.001110"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "221.630981 5.999908 112.538818"
 }
 // entity 41
@@ -616,7 +616,7 @@ wood/woodplank04
 "modelscale" "1.5"
 "spawnflags" "6"
 "angles" "88.826134 179.999573 179.999573"
-"model" "models/mapobjects/nateleaf1/nateivy1_quad.obj"
+"model" "models/mapobjects/nateleaf1/nateivy1.obj"
 "origin" "218.170425 5.999947 105.944336"
 }
 // entity 42

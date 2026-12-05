@@ -24892,7 +24892,7 @@ brushDef
 // entity 510
 {
 "classname" "func_group"
-"chamfer_convexwidth" "2"
+"bevel_convexwidth" "2"
 // brush 0
 {
 brushDef
@@ -25725,7 +25725,7 @@ brushDef
 // entity 511
 {
 "classname" "func_group"
-"chamfer_convexwidth" "2"
+"bevel_convexwidth" "2"
 // brush 0
 {
 brushDef
@@ -26077,8 +26077,8 @@ brushDef
 // entity 512
 {
 "classname" "func_group"
-"chamfer_concavewidth" "2"
-"chamfer_convexwidth" "2.2"
+"bevel_concavewidth" "2"
+"bevel_convexwidth" "2.2"
 // brush 0
 {
 brushDef

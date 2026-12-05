@@ -18610,8 +18610,8 @@ brushDef
 // entity 251
 {
 "classname" "func_light"
-"chamfer_convexwidth" "10"
-"chamfer_concavewidth" "6"
+"bevel_convexwidth" "10"
+"bevel_concavewidth" "6"
 "smooth" "12"
 "type" "surface"
 "light" "500"
