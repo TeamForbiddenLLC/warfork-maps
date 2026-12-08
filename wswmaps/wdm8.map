@@ -10161,7 +10161,7 @@ baxandall/teleglow_02
 {
 "classname" "misc_model"
 "origin" "275 1132 257"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 "angle" "90"
 "modelscale" "0.8"
@@ -10226,7 +10226,7 @@ baxandall/teleglow_02
 {
 "classname" "misc_model"
 "origin" "1263 876 129"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 "angle" "90"
 "modelscale" "0.8"

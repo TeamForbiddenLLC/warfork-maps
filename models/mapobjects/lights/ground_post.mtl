@@ -1,0 +1,25 @@
+# Exported by Gskelview
+
+newmtl textures/blx_wtest3/blx_wt3_surfmetal3
+Ka 1.0 1.0 1.0
+Kd 1 1 1
+Ks 0.0 0.0 0.0
+Ns 10.0
+illum 2
+map_Kd textures/blx_wtest3/blx_wt3_surfmetal3
+
+newmtl textures/lights/bright2_5000
+Ka 1.0 1.0 1.0
+Kd 1 1 1
+Ks 0.0 0.0 0.0
+Ns 10.0
+illum 2
+map_Kd textures/lights/bright2_5000
+
+newmtl textures/blx_wtest3/blx_wt3_pillar2
+Ka 1.0 1.0 1.0
+Kd 1 1 1
+Ks 0.0 0.0 0.0
+Ns 10.0
+illum 2
+map_Kd textures/blx_wtest3/blx_wt3_pillar2

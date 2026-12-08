@@ -9726,77 +9726,77 @@ blx_wtest3/blx_wt3_floor4_nonsolid
 {
 "classname" "misc_model"
 "origin" "6 646 704"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 54
 {
 "classname" "misc_model"
 "origin" "-746 -426 896"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 55
 {
 "classname" "misc_model"
 "origin" "-850 -450 512"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 56
 {
 "classname" "misc_model"
 "origin" "-842 -194 512"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 57
 {
 "classname" "misc_model"
 "origin" "-442 478 448"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 58
 {
 "classname" "misc_model"
 "origin" "742 510 416"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 59
 {
 "classname" "misc_model"
 "origin" "1488 260 576"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 60
 {
 "classname" "misc_model"
 "origin" "422 -250 704"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 61
 {
 "classname" "misc_model"
 "origin" "302 -34 704"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 62
 {
 "classname" "misc_model"
 "origin" "310 422 704"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 63
 {
 "classname" "misc_model"
 "origin" "326 646 704"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 64
@@ -9899,14 +9899,14 @@ blx_wtest3/blx_wt3_floor4_nonsolid
 {
 "classname" "misc_model"
 "origin" "734 -130 416"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 76
 {
 "classname" "misc_model"
 "origin" "1488 60 576"
-"model" "models/mapobjects/wsw_tech1/light_ground_2.ase"
+"model" "models/mapobjects/lights/ground_post.obj"
 "spawnflags" "4"
 }
 // entity 77

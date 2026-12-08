@@ -47,12 +47,12 @@
 		*MATERIAL_DIFFUSE	1.000000	1.000000	1.000000
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/blx_wtest3/blx_wt3_light"
+			*MAP_NAME	"textures/lights/tech_500"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"..\textures\blx_wtest3\blx_wt3_light.jpg"
+			*BITMAP	"textures/lights/tech_500"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}
