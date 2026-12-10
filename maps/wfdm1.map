@@ -21,8 +21,6 @@
 "ambient_gridscale" "1.0"
 "rad_gridscale" "1.5"
 "_blocksize" "512"
-"ambient_gatherradius:og" "1000"
-"ambient_testriadius_og" "300"
 // brush 0
 {
 brushDef
