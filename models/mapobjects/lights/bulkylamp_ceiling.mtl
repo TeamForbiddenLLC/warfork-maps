@@ -3,6 +3,10 @@ newmtl textures/lights/boqulightstripe_blue_800
 Kd 1.0 1.0 1.0
 map_Kd textures/lights/boqulightstripe_blue_800
 
+newmtl textures/tag_light
+Kd 1.0 1.0 1.0
+map_Kd textures/tag_light
+
 newmtl textures/exwsw/eX_trim_baseboard_03
 Kd 1.0 1.0 1.0
 map_Kd textures/exwsw/eX_trim_baseboard_03

@@ -25309,7 +25309,7 @@ brushDef
 "classname" "misc_model"
 "collisiontype" "none"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm6/Spotlight_Wall_2.ase"
+"model" "models/mapobjects/lights/spotlight_wall2.obj"
 "origin" "-32.000000 -448.000000 -104.000000"
 }
 // entity 316
