@@ -19207,6 +19207,7 @@ brushDef
 "angle" "-179.999985"
 "origin" "384 -224 -160"
 "prefab" "prefabs/dm16/model_wall5.map"
+"nosolid" "1"
 }
 // entity 277
 {
@@ -19318,6 +19319,7 @@ brushDef
 "angle" "-90.000000"
 "origin" "1036 -1662 164"
 "prefab" "prefabs/dm16/model_ceiling1.map"
+"nosolid" "1"
 }
 // entity 291
 {
@@ -19399,6 +19401,7 @@ brushDef
 {
 "classname" "misc_prefab"
 "spawnflags" "4"
+"model" "models/mapobjects/wdm16/model_stairs_small_broken.ase"
 "origin" "1280.000000 -1664.000000 0.000000"
 "prefab" "prefabs/dm16/model_stairs_small_broken.map"
 }
@@ -19408,6 +19411,7 @@ brushDef
 "spawnflags" "4"
 "origin" "320 -256 -15"
 "prefab" "prefabs/dm16/model_ceiling_lamp_single.map"
+"nosolid" "1"
 }
 // entity 303
 {
@@ -19415,4 +19419,5 @@ brushDef
 "spawnflags" "4"
 "origin" "320 -416 -15"
 "prefab" "prefabs/dm16/model_ceiling_lamp_single.map"
+"nosolid" "1"
 }

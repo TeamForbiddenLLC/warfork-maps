@@ -13,6 +13,8 @@
 "ambient" "15"
 "ambient_gatherradius" "800"
 "rad_gridscale" "1.5"
+"cutoff" "1.5"
+"fadeout" "0.2"
 // brush 0
 {
 brushDef

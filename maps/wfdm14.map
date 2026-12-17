@@ -9,6 +9,8 @@
 "ambient" "22"
 "_lightintensity" "2.5"
 "message" "Reflected"
+"cutoff" "1.5"
+"fadeout" "0.2"
 // brush 0
 {
 brushDef
