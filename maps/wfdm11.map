@@ -8855,12 +8855,24 @@ brushDef
 {
 brushDef
 {
-( -184 -1024 -248 ) ( -184 -1024 -288 ) ( -64 -920 -288 ) ( ( -0.015625 0 0 ) ( 0 0.015625 0 ) ) common/aidonotenter 0 0 0
-( -32 -920 -248 ) ( -32 -920 -288 ) ( -32 -1024 -288 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0 ) ) common/aidonotenter 0 0 0
-( -184 -1024 -288 ) ( -184 -1024 -248 ) ( -32 -1024 -248 ) ( ( 0.015625 -0 0 ) ( 0 0.015625 0 ) ) common/aidonotenter 0 0 0
-( -32 -920 -288 ) ( -32 -920 -248 ) ( -64 -920 -288 ) ( ( -0.015625 0 0 ) ( 0 0.015625 0 ) ) common/aidonotenter 0 0 0
-( -32 -1024 -288 ) ( -32 -928 -288 ) ( -176 -1024 -288 ) ( ( 0 -0.015625 0 ) ( -0.015625 0 0 ) ) common/aidonotenter 0 0 0
-( -32 -928 -248 ) ( -32 -1024 -248 ) ( -176 -1024 -248 ) ( ( 0 0.0156239998 0 ) ( -0.0156239998 0 0 ) ) common/aidonotenter 0 0 0
+( -168 -1024 -240 ) ( -168 -1024 -280 ) ( -48 -920 -280 ) ( ( -0.015625 0 -0.1889220178 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -920 -240 ) ( -16 -920 -280 ) ( -16 -1024 -280 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -168 -1024 -280 ) ( -168 -1024 -240 ) ( -16 -1024 -240 ) ( ( 0.015625 0 -0.25 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -920 -280 ) ( -16 -920 -240 ) ( -48 -920 -280 ) ( ( -0.015625 0 -0.25 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -1024 -280 ) ( -16 -928 -280 ) ( -160 -1024 -280 ) ( ( 0 -0.015625 -0.25 ) ( -0.015625 0 0 ) ) common/botclip 0 0 0
+( -16 -928 -232 ) ( -16 -1024 -232 ) ( -160 -1024 -232 ) ( ( 0 0.0156239998 -0.2499839813 ) ( -0.0156239998 0 0 ) ) common/botclip 0 0 0
+}
+}
+// brush 729
+{
+brushDef
+{
+( -200 -1024 -240 ) ( -200 -1024 -280 ) ( -80 -920 -280 ) ( ( -0.015625 -0 0.1889226437 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -920 -240 ) ( -16 -920 -280 ) ( -16 -1024 -280 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -168 -1024 -280 ) ( -168 -1024 -240 ) ( -16 -1024 -240 ) ( ( 0.015625 0 -0.25 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -920 -280 ) ( -16 -920 -240 ) ( -48 -920 -280 ) ( ( -0.015625 0 -0.25 ) ( 0 0.015625 0.125 ) ) common/botclip 0 0 0
+( -16 -1024 -280 ) ( -16 -928 -280 ) ( -160 -1024 -280 ) ( ( 0 -0.015625 -0.25 ) ( -0.015625 0 0 ) ) common/botclip 0 0 0
+( -16 -928 -240 ) ( -16 -1024 -240 ) ( -160 -1024 -240 ) ( ( 0 0.0156239998 -0.2499839813 ) ( -0.0156239998 0 0 ) ) common/botclip 0 0 0
 }
 }
 }
@@ -9366,6 +9378,7 @@ brushDef
 "angle" "90.000000"
 "model" "models/mapobjects/wdm11/light_pole.obj"
 "origin" "-1401.000000 -794.000000 32.000000"
+"collisiontype" "extrude"
 }
 // entity 69
 {
@@ -9464,6 +9477,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 -536.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 80
 {
@@ -9473,6 +9487,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 -444.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 81
 {
@@ -9482,6 +9497,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 144.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 82
 {
@@ -9491,6 +9507,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 236.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 83
 {
@@ -9500,6 +9517,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 144.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 84
 {
@@ -9509,6 +9527,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 236.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 85
 {
@@ -9518,6 +9537,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 -536.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 86
 {
@@ -9527,6 +9547,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 -444.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 87
 {
@@ -9536,6 +9557,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 -96.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 88
 {
@@ -9545,6 +9567,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-513.000000 -96.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 89
 {
@@ -9554,6 +9577,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 -4.000000 304.000000"
+"collisiontype" "none"
 }
 // entity 90
 {
@@ -9563,6 +9587,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-513.000000 -4.000000 120.000000"
+"collisiontype" "none"
 }
 // entity 91
 {
@@ -9661,6 +9686,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "703.000000 -576.000000 -94.000000"
+"collisiontype" "none"
 }
 // entity 102
 {
@@ -9669,6 +9695,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "703.000000 -392.000000 -94.000000"
+"collisiontype" "none"
 }
 // entity 103
 {
@@ -9877,6 +9904,7 @@ brushDef
 "angle" "90.000000"
 "model" "models/mapobjects/wdm11/light_pole.obj"
 "origin" "-1173.000000 -166.000000 -192.000000"
+"collisiontype" "extrude"
 }
 // entity 126
 {
@@ -9885,6 +9913,7 @@ brushDef
 "angle" "-54.315155"
 "model" "models/mapobjects/wdm11/door_right.obj"
 "origin" "-1028.713135 912.698303 64.000000"
+"collisiontype" "none"
 }
 // entity 127
 {
@@ -9893,6 +9922,7 @@ brushDef
 "angle" "70.423302"
 "model" "models/mapobjects/wdm11/door_left.obj"
 "origin" "-1244.703735 870.748047 64.000000"
+"collisiontype" "none"
 }
 // entity 128
 {
@@ -10116,6 +10146,7 @@ brushDef
 "angle" "-90.000000"
 "model" "models/mapobjects/wsw_adverts/tech_add_1.ase"
 "origin" "-872 1024 240"
+"collisiontype" "none"
 }
 // entity 153
 {
@@ -10609,6 +10640,7 @@ brushDef
 "spawnflags" "5"
 "model" "models/mapobjects/wsw_adverts/tech_add_2.ase"
 "origin" "-416.000000 416.000000 224.000000"
+"collisiontype" "none"
 }
 // entity 209
 {
@@ -10821,6 +10853,7 @@ brushDef
 "spawnflags" "4"
 "model" "models/mapobjects/courtyard/warehouse_c.ase"
 "origin" "-8.000000 252.000000 168.000000"
+"collisiontype" "none"
 }
 // entity 234
 {
@@ -10829,6 +10862,7 @@ brushDef
 "spawnflags" "4"
 "model" "models/mapobjects/courtyard/warehouse_c.ase"
 "origin" "-523.999939 -271.999939 261.999939"
+"collisiontype" "none"
 }
 // entity 235
 {
@@ -10910,6 +10944,7 @@ brushDef
 "angles" "0 0 90"
 "model" "models/mapobjects/lights/walllamp1.obj"
 "origin" "-1080 929.841 -33.8531"
+"collisiontype" "none"
 }
 // entity 245
 {

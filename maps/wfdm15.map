@@ -11483,6 +11483,7 @@ brushDef
 "angle" "2.50448e-06"
 "model" "models/mapobjects/wsw_adverts/tech_add_2_w_nolights.ase"
 "origin" "384 120 616"
+"collisiontype" "none"
 }
 // entity 68
 {
@@ -11491,6 +11492,7 @@ brushDef
 "angle" "-180"
 "model" "models/mapobjects/wsw_adverts/tech_add_1_d.ase"
 "origin" "-16 472 1232"
+"collisiontype" "none"
 }
 // entity 69
 {
@@ -11510,6 +11512,7 @@ brushDef
 "angle" "90"
 "model" "models/mapobjects/wsw_adverts/tech_add_2_w.ase"
 "origin" "-144 -128 736"
+"collisiontype" "none"
 }
 // entity 71
 {
@@ -11562,6 +11565,7 @@ brushDef
 "modelscale" "2"
 "model" "models/mapobjects/wsw_tech1/light_spot_1.ase"
 "origin" "-712 -432 1136"
+"collisiontype" "none"
 }
 // entity 77
 {
@@ -11656,6 +11660,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "175"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 88
 {
@@ -11674,6 +11679,7 @@ brushDef
 "light" "350"
 "softness" "20"
 "radius" "200"
+"collisiontype" "none"
 }
 // entity 90
 {
@@ -11690,7 +11696,7 @@ brushDef
 "model" "models/mapobjects/lights/light_ceil1blue.ase"
 "origin" "904 158 1136"
 "angle" "-90"
-"collisiontype" "wrapdetail"
+"collisiontype" "none"
 "_color" "0.85 1 1"
 "light" "350"
 "haloshader" "halo_large"
@@ -12445,6 +12451,7 @@ brushDef
 "light" "350"
 "radius" "200"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 198
 {
@@ -12479,6 +12486,7 @@ brushDef
 "light" "350"
 "radius" "200"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 202
 {
@@ -12687,6 +12695,7 @@ brushDef
 "_color" "0.85 1 1"
 "light" "400"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 228
 {
@@ -12696,6 +12705,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "250"
 "softness" "200"
+"collisiontype" "none"
 }
 // entity 229
 {
@@ -12710,6 +12720,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "250"
 "softness" "200"
+"collisiontype" "none"
 }
 // entity 231
 {
@@ -12720,6 +12731,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "175"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 232
 {
@@ -12730,6 +12742,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "175"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 233
 {
@@ -12740,6 +12753,7 @@ brushDef
 "_color" "0.682353 0.784314 1"
 "light" "250"
 "softness" "20"
+"collisiontype" "none"
 }
 // entity 234
 //@$& editor_hidecolor
@@ -12837,7 +12851,7 @@ brushDef
 "model" "models/mapobjects/lights/light_ceil1blue.ase"
 "origin" "512 54 880"
 "angle" "-90"
-"collisiontype" "wrapdetail"
+"collisiontype" "none"
 "_color" "0.85 1 1"
 "light" "350"
 "haloshader" "halo_large"
