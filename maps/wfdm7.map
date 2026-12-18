@@ -18515,10 +18515,10 @@ terrain/rocks001_512x512
 }
 // entity 124
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "angle" "90"
-"modelscale" "0.4"
-"model" "models/mapobjects/handrails/m_handrail_1small.obj"
+"modelscale" "0.8"
+"prefab" "prefabs/handrails/m_handrail_1small.map"
 "origin" "-392 -288 392"
 "collisiontype" "none"
 }

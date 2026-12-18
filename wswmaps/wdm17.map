@@ -1,4 +1,5 @@
 
+//@$& layerdef "0" -1 0 0 0
 // entity 0
 {
 "classname" "worldspawn"
@@ -9381,7 +9382,7 @@ common/fullclip
 ( 212 44 0 ) ( 212 44 160 ) ( 180 12 160 ) common/nodrawnonsolid 48 42.6666259766 0 -0.25 0.3750000894 0 0 0
 ( 292 -52 64 ) ( 292 60 64 ) ( 212 -52 64 ) common/nodrawnonsolid 66.7826690674 5.5653076172 90 0.71875 0.7187501788 0 0 0
 ( 212 44 160 ) ( 212 44 0 ) ( 276 12 160 ) common/nodrawnonsolid 68.2666320801 42.6666259766 0 -0.4687500298 0.3750000894 0 0 0
-( 242 -16 160 ) ( 242 -16 0 ) ( 210 -48 0 ) decals/decal_telesign_left 57.8064575195 44.0000305176 0 -0.2421875149 0.3636363149 0 0 0
+( 242 -16 160 ) ( 242 -16 0 ) ( 210 -48 0 ) decals/decal_telesign_left 231.2258300781 176.0001220703 0 -0.0605468787 0.0909090787 0 0 0
 }
 // brush 1043
 {
@@ -12902,11 +12903,11 @@ common/fullclip
 }
 // entity 72
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "748.000000 -716.000061 240.000000"
-"model" "models/mapobjects/handrails/m_handrail_smallcorner.obj"
+"prefab" "prefabs/handrails/m_handrail_smallcorner.map"
 "angle" "0.000003"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 "spawnflags" "6"
 }
 // entity 73
@@ -12942,10 +12943,10 @@ common/fullclip
 }
 // entity 77
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "144.000244 -832.000122 224.000015"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
-"modelscale" "0.350000"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
+"modelscale" "0.700000"
 "angle" "-135.193192"
 "spawnflags" "6"
 }
@@ -13116,11 +13117,11 @@ common/fullclip
 }
 // entity 98
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "883.999878 -939.999878 240.000000"
-"model" "models/mapobjects/handrails/m_handrail_smallcorner.obj"
+"prefab" "prefabs/handrails/m_handrail_smallcorner.map"
 "angle" "-90.000000"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 }
 // entity 99
 {
@@ -13148,20 +13149,20 @@ common/fullclip
 }
 // entity 102
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "1128.000000 -832.000000 224.000000"
-"model" "models/mapobjects/handrails/m_handrail_1small.obj"
+"prefab" "prefabs/handrails/m_handrail_1small.map"
 "angle" "-90.000000"
 "spawnflags" "4"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 }
 // entity 103
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "524.000000 -692.000000 240.000000"
-"model" "models/mapobjects/handrails/m_handrail_smallcorner.obj"
+"prefab" "prefabs/handrails/m_handrail_smallcorner.map"
 "angle" "90.000000"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 "spawnflags" "6"
 }
 // entity 104
@@ -13426,10 +13427,10 @@ common/fullclip
 }
 // entity 137
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "1044.000000 -772.000000 416.000000"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
-"modelscale" "0.330000"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
+"modelscale" "0.660000"
 "spawnflags" "4"
 }
 // entity 138
@@ -14241,11 +14242,11 @@ common/fullclip
 }
 // entity 239
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-932.000000 -1072.000000 160.000000"
-"model" "models/mapobjects/handrails/m_handrail_1small.obj"
+"prefab" "prefabs/handrails/m_handrail_1small.map"
 "angle" "-90.000000"
-"modelscale" "0.330000"
+"modelscale" "0.660000"
 "spawnflags" "6"
 }
 // entity 240
@@ -14744,11 +14745,11 @@ common/fullclip
 }
 // entity 291
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-519.999939 -136.000122 128.000000"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
 "angle" "89.999992"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 "spawnflags" "4"
 }
 // entity 292
@@ -15277,10 +15278,10 @@ common/fullclip
 }
 // entity 356
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "671.999817 127.999771 416.000000"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
-"modelscale" "0.350000"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
+"modelscale" "0.700000"
 "angle" "134.806808"
 "spawnflags" "4"
 }
@@ -15441,46 +15442,46 @@ common/fullclip
 }
 // entity 376
 {
-"classname" "misc_model"
-"origin" "-741.000244 -901.000061 199.000000"
-"model" "models/mapobjects/handrails/m_handrail_upwards.obj"
+"classname" "misc_prefab"
+"origin" "-741 -901 262.75"
+"prefab" "prefabs/handrails/m_handrail_upwards.map"
 "angle" "-90.000000"
 "spawnflags" "4"
-"modelscale" "0.330000"
+"modelscale" "0.66"
 }
 // entity 377
 {
-"classname" "misc_model"
-"origin" "-662.000000 -826.000000 127.000000"
-"model" "models/mapobjects/handrails/m_handrail_upwards.obj"
+"classname" "misc_prefab"
+"origin" "-662 -826 190.75"
+"prefab" "prefabs/handrails/m_handrail_upwards.map"
 "angle" "-179.999985"
 "spawnflags" "4"
-"modelscale" "0.330000"
+"modelscale" "0.66"
 }
 // entity 378
 {
-"classname" "misc_model"
-"origin" "-329.999969 87.999969 167.000000"
-"model" "models/mapobjects/handrails/m_handrail_upwards.obj"
+"classname" "misc_prefab"
+"origin" "-330 88 230.75"
+"prefab" "prefabs/handrails/m_handrail_upwards.map"
 "angle" "0.000009"
 "spawnflags" "4"
-"modelscale" "0.330000"
+"modelscale" "0.66"
 }
 // entity 379
 {
-"classname" "misc_model"
-"origin" "-329.999969 233.999969 167.000000"
-"model" "models/mapobjects/handrails/m_handrail_upwards.obj"
+"classname" "misc_prefab"
+"origin" "-330 234 230.75"
+"prefab" "prefabs/handrails/m_handrail_upwards.map"
 "angle" "0.000009"
 "spawnflags" "4"
-"modelscale" "0.330000"
+"modelscale" "0.66"
 }
 // entity 380
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-275.313629 27.313446 208.000015"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
-"modelscale" "0.300000"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
+"modelscale" "0.600000"
 "angle" "179.806824"
 "spawnflags" "4"
 }
@@ -16071,11 +16072,11 @@ common/fullclip
 }
 // entity 434
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 -1112.000000 240.000000"
-"model" "models/mapobjects/handrails/m_handrail1_long.obj"
+"prefab" "prefabs/handrails/m_handrail1_long.map"
 "angle" "-90.000000"
-"modelscale" "0.350000"
+"modelscale" "0.700000"
 "spawnflags" "4"
 }
 // entity 435
@@ -16288,8 +16289,3 @@ common/fullclip
 "spawnflags" "4"
 "modelscale" "0.860000"
 }
-
-
-
-
-

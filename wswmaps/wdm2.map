@@ -34093,76 +34093,76 @@ metal/metalbaseyellow0033
 }
 // entity 619
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 -240.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 }
 // entity 620
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 -136.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 }
 // entity 621
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 -32.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 }
 // entity 622
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 72.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 }
 // entity 623
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "56.000000 176.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 }
 // entity 624
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "168.000015 176.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 "angle" "-179.999985"
 }
 // entity 625
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "168.000000 72.000008 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 "angle" "-179.999985"
 }
 // entity 626
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "168.000000 -32.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 "angle" "-179.999985"
 }
 // entity 627
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "168.000000 -136.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 "angle" "-179.999985"
 }
 // entity 628
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "168.000015 -240.000000 792.000000"
-"model" "models/mapobjects/handrails/railing_square_orange.ase"
+"prefab" "prefabs/handrails/railing_square_orange.map"
 "spawnflags" "4"
 "angle" "-179.999985"
 }

@@ -11863,9 +11863,9 @@ brushDef
 }
 // entity 265
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-1184 716 -212"
-"model" "models/mapobjects/handrails/handrail_2.obj"
+"prefab" "prefabs/handrails/handrail_2.map"
 "modelscale" "1.5"
 }
 // entity 266

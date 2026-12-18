@@ -12928,9 +12928,9 @@ brushDef
 }
 // entity 254
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-140 -94 1170.5"
-"model" "models/mapobjects/handrails/handrail_1.obj"
+"prefab" "prefabs/handrails/handrail_1.map"
 "angle" "-90"
 "modelscale" "0.8"
 }

@@ -36694,8 +36694,8 @@ brushDef
 }
 // entity 475
 {
-"classname" "misc_model"
-"model" "models/mapobjects/handrails/handrail_2.obj"
+"classname" "misc_prefab"
+"prefab" "prefabs/handrails/handrail_2.map"
 "origin" "1654.46 1784.53 30.55"
 "modelscale_vec" "2.45538 1.93333 1.81818"
 }
@@ -37563,18 +37563,18 @@ brushDef
 }
 // entity 501
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "1804 971 86.5"
-"model" "models/mapobjects/handrails/m_handrail_upwards.obj"
-"modelscale" "0.45"
+"prefab" "prefabs/handrails/m_handrail_upwards.map"
+"modelscale" "0.90"
 "collisiontype" "none"
 }
 // entity 502
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "1960 971 56"
-"model" "models/mapobjects/handrails/m_handrail_1small.obj"
-"modelscale" "0.42"
+"prefab" "prefabs/handrails/m_handrail_1small.map"
+"modelscale" "0.84"
 }
 // entity 503
 {

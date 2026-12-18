@@ -18213,7 +18213,7 @@ blx_wtest3/blx_wt3_surfmetal2
 {
 "classname" "misc_model"
 "origin" "784.000000 783.999939 704.000000"
-"model" "models/mapobjects/wdm5/wdm5_BlueSignThinBroken1.ase"
+"model" "models/mapobjects/wsw_adverts/blueSignThinBroken1.ase"
 "spawnflags" "4"
 "angle" "-179.999985"
 }

@@ -26665,9 +26665,9 @@ terrain/rocks006_512x512
 }
 // entity 388
 {
-"classname" "misc_model"
+"classname" "misc_prefab"
 "origin" "-745 -4640 224"
-"model" "models/mapobjects/handrails/handrail_1.obj"
+"prefab" "prefabs/handrails/handrail_1.map"
 "angle" "-90"
 }
 // entity 389

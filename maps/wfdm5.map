@@ -18918,7 +18918,7 @@ brushDef
 "classname" "misc_model"
 "spawnflags" "4"
 "angle" "113.191269"
-"model" "models/mapobjects/wdm5//fasade1_corner1_simple2.ase"
+"model" "models/mapobjects/city/fasade1_corner1_simple2.obj"
 "origin" "756.760132 997.054321 2399.999756"
 "collisiontype" "none"
 "samplesize" "8"
@@ -19046,7 +19046,7 @@ brushDef
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm5//upperrl_floor_door.ase"
+"model" "models/mapobjects/wdm5/upperrl_floor_door.ase"
 "origin" "1244.000000 988.000000 600.000000"
 "collisiontype" "none"
 }
