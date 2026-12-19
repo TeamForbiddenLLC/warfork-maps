@@ -11772,14 +11772,14 @@ decals/poster_weapons
 {
 "classname" "misc_model"
 "origin" "392.000000 960.000000 -16.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 // entity 129
 {
 "classname" "misc_model"
 "origin" "292.000000 936.000000 -16.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "modelscale" "1.400000"
 "spawnflags" "4"
 }
@@ -11787,7 +11787,7 @@ decals/poster_weapons
 {
 "classname" "misc_model"
 "origin" "296.000000 860.000000 -16.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 // entity 131

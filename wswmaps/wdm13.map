@@ -16769,7 +16769,7 @@ hexagons/metalcollumn01
 {
 "classname" "misc_model"
 "origin" "1314.75 -1656.49 64"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "angle" "-44.3802"
 "spawnflags" "4"
 }
@@ -16777,7 +16777,7 @@ hexagons/metalcollumn01
 {
 "classname" "misc_model"
 "origin" "1290.99 -1707.13 0"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "angle" "-20.0003"
 "spawnflags" "4"
 }
@@ -16785,7 +16785,7 @@ hexagons/metalcollumn01
 {
 "classname" "misc_model"
 "origin" "1316 -1648 0"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 // entity 162

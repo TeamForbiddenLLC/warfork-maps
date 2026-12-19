@@ -1368,7 +1368,7 @@ brushDef
 {
 brushDef
 {
-( 384 262144 262144 ) ( 384 -262144 262144 ) ( 384 -262144 -262144 ) ( ( -0.015625 -0 0 ) ( 0 0.015625 0 ) ) common/nodrawnonsolid 134217728 0 0
+( 448 262144 262144 ) ( 448 -262144 262144 ) ( 448 -262144 -262144 ) ( ( -0.015625 0 0 ) ( 0 0.015625 0 ) ) common/nodrawnonsolid 134217728 0 0
 ( 704 -262144 262144 ) ( 704 262144 262144 ) ( 704 262144 -262144 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0 ) ) common/nodrawnonsolid 134217728 0 0
 ( -262144 -992 262144 ) ( 262144 -992 262144 ) ( 262144 -992 -262144 ) ( ( 0.015625 -0 0 ) ( 0 0.015625 0 ) ) common/nodrawnonsolid 134217728 0 0
 ( 262144 -960 262144 ) ( -262144 -960 262144 ) ( -262144 -960 -262144 ) ( ( -0.003125 0 0.8000000119 ) ( -0 0.0052080001 0.3333329856 ) ) decals/plasterworn0030 0 0 0
@@ -6399,12 +6399,12 @@ brushDef
 {
 brushDef
 {
-( 1728 262144 262144 ) ( 1728 -262144 262144 ) ( 1728 -262144 -262144 ) ( ( -0.0078119999 -0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 134217728 0 0
-( 1856 -262144 262144 ) ( 1856 262144 262144 ) ( 1856 262144 -262144 ) ( ( 0.0078119999 0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 134217728 0 0
-( -262144 -608 262144 ) ( 262144 -608 262144 ) ( 262144 -608 -262144 ) ( ( 0.0078119999 -0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 134217728 0 0
-( 262144 -576 262144 ) ( -262144 -576 262144 ) ( -262144 -576 -262144 ) ( ( -0.0078119999 0 0 ) ( -0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 134217728 0 0
-( 262144 -262144 192 ) ( 262144 262144 192 ) ( -262144 262144 192 ) ( ( 0 -0.0078119999 0 ) ( -0.015625 0 0 ) ) blx_wtest3/blx_wt3_ceil3 134217728 0 0
-( 262144 262144 256 ) ( 262144 -262144 256 ) ( -262144 -262144 256 ) ( ( 0 0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 134217728 0 0
+( 1728 262144 262144 ) ( 1728 -262144 262144 ) ( 1728 -262144 -262144 ) ( ( -0.0078119999 -0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 0 0 0
+( 1856 -262144 262144 ) ( 1856 262144 262144 ) ( 1856 262144 -262144 ) ( ( 0.0078119999 0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 0 0 0
+( -262144 -608 262144 ) ( 262144 -608 262144 ) ( 262144 -608 -262144 ) ( ( 0.0078119999 -0 0 ) ( 0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 0 0 0
+( 262144 -576 262144 ) ( -262144 -576 262144 ) ( -262144 -576 -262144 ) ( ( -0.0078119999 0 0 ) ( -0 0.015625 0 ) ) blx_wtest3/blx_wt3_ceil3 0 0 0
+( 262144 -262144 192 ) ( 262144 262144 192 ) ( -262144 262144 192 ) ( ( 0 -0.0078119999 0 ) ( -0.015625 0 0 ) ) blx_wtest3/blx_wt3_ceil3 0 0 0
+( 262144 262144 256 ) ( 262144 -262144 256 ) ( -262144 -262144 256 ) ( ( 0 0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 0 0 0
 }
 }
 // brush 528
@@ -6590,24 +6590,24 @@ brushDef
 {
 brushDef
 {
-( 1728 262144 262144 ) ( 1728 -262144 262144 ) ( 1728 -262144 -262144 ) ( ( -0.015625 -0 0.000008 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall3 134217728 0 0
-( 1824 -262144 262144 ) ( 1824 262144 262144 ) ( 1824 262144 -262144 ) ( ( 0.015625 0 0 ) ( 0 0.0052080001 0 ) ) common/caulk 134217728 0 0
-( -262144 -1088 262144 ) ( 262144 -1088 262144 ) ( 262144 -1088 -262144 ) ( ( 0.0104170004 -0 0 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall4 134217728 0 0
-( 262144 -1024 262144 ) ( -262144 -1024 262144 ) ( -262144 -1024 -262144 ) ( ( -0.0104170004 0 -0 ) ( -0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall2 134217728 0 0
-( 262144 -262144 0 ) ( 262144 262144 0 ) ( -262144 262144 0 ) ( ( 0 -0.0104170004 -0 ) ( -0.015625 0 -0 ) ) common/caulk 134217728 0 0
-( 262144 262144 192 ) ( 262144 -262144 192 ) ( -262144 -262144 192 ) ( ( 0 0.0104170004 0 ) ( -0.015625 0 0 ) ) common/caulk 134217728 0 0
+( 1728 262144 262144 ) ( 1728 -262144 262144 ) ( 1728 -262144 -262144 ) ( ( -0.015625 -0 0.000008 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall3 0 0 0
+( 1824 -262144 262144 ) ( 1824 262144 262144 ) ( 1824 262144 -262144 ) ( ( 0.015625 0 0 ) ( 0 0.0052080001 0 ) ) common/caulk 0 0 0
+( -262144 -1088 262144 ) ( 262144 -1088 262144 ) ( 262144 -1088 -262144 ) ( ( 0.0104170004 -0 0 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall4 0 0 0
+( 262144 -1024 262144 ) ( -262144 -1024 262144 ) ( -262144 -1024 -262144 ) ( ( -0.0104170004 0 -0 ) ( -0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall2 0 0 0
+( 262144 -262144 0 ) ( 262144 262144 0 ) ( -262144 262144 0 ) ( ( 0 -0.0104170004 -0 ) ( -0.015625 0 -0 ) ) common/caulk 0 0 0
+( 262144 262144 192 ) ( 262144 -262144 192 ) ( -262144 -262144 192 ) ( ( 0 0.0104170004 0 ) ( -0.015625 0 0 ) ) common/caulk 0 0 0
 }
 }
 // brush 544
 {
 brushDef
 {
-( 1776 262144 262144 ) ( 1776 -262144 262144 ) ( 1776 -262144 -262144 ) ( ( -0.03125 -0 0 ) ( 0 0.0104170004 0 ) ) blx_wtest3/blx_wt3_wall2 134217728 0 0
-( 1856 -262144 262144 ) ( 1856 262144 262144 ) ( 1856 262144 -262144 ) ( ( 0.03125 0 0 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall2 134217728 0 0
-( -262144 -608 262144 ) ( 262144 -608 262144 ) ( 262144 -608 -262144 ) ( ( 0.0625 -0 0 ) ( 0 0.0078119999 0 ) ) blx_wtest3/blx_wt3_pillar 134217728 0 0
-( 262144 -576 262144 ) ( -262144 -576 262144 ) ( -262144 -576 -262144 ) ( ( 0 -0.0078119999 0 ) ( -0.015625 0 0 ) ) blx_wtest3/blx_wt3_pillar2 134217728 0 0
-( 262144 -262144 0 ) ( 262144 262144 0 ) ( -262144 262144 0 ) ( ( 0 -0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 134217728 0 0
-( 262144 262144 192 ) ( 262144 -262144 192 ) ( -262144 -262144 192 ) ( ( 0 0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 134217728 0 0
+( 1776 262144 262144 ) ( 1776 -262144 262144 ) ( 1776 -262144 -262144 ) ( ( -0.03125 -0 0 ) ( 0 0.0104170004 0 ) ) blx_wtest3/blx_wt3_wall2 0 0 0
+( 1856 -262144 262144 ) ( 1856 262144 262144 ) ( 1856 262144 -262144 ) ( ( 0.03125 0 0 ) ( 0 0.0052080001 0 ) ) blx_wtest3/blx_wt3_wall2 0 0 0
+( -262144 -608 262144 ) ( 262144 -608 262144 ) ( 262144 -608 -262144 ) ( ( 0.0625 -0 0 ) ( 0 0.0078119999 0 ) ) blx_wtest3/blx_wt3_pillar 0 0 0
+( 262144 -576 262144 ) ( -262144 -576 262144 ) ( -262144 -576 -262144 ) ( ( 0 -0.0078119999 0 ) ( -0.015625 0 0 ) ) blx_wtest3/blx_wt3_pillar2 0 0 0
+( 262144 -262144 0 ) ( 262144 262144 0 ) ( -262144 262144 0 ) ( ( 0 -0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 0 0 0
+( 262144 262144 192 ) ( 262144 -262144 192 ) ( -262144 -262144 192 ) ( ( 0 0.015625 0 ) ( -0.015625 0 0 ) ) common/caulk 0 0 0
 }
 }
 // brush 545
@@ -11218,6 +11218,42 @@ brushDef
 ( 1584 -64 -128 ) ( 1584 -184 -128 ) ( 1704 -64 -128 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0 ) ) common/caulk 0 0 0
 }
 }
+// brush 924
+{
+brushDef
+{
+( 1776 262144 262144 ) ( 1776 -262144 262144 ) ( 1776 -262144 -262144 ) ( ( -0.03125 0 0.000016 ) ( 0 0.0208320003 0 ) ) common/caulk 0 0 0
+( 1824 -262144 262144 ) ( 1824 262144 262144 ) ( 1824 262144 -262144 ) ( ( 0.015625 0 0 ) ( 0 0.0052080001 0 ) ) common/caulk 0 0 0
+( -262144 -1024 262144 ) ( 262144 -1024 262144 ) ( 262144 -1024 -262144 ) ( ( 0.0208340008 0 0 ) ( 0 0.0208320003 0 ) ) common/caulk 0 0 0
+( 262144 -608 262144 ) ( -262144 -608 262144 ) ( -262144 -608 -262144 ) ( ( -0.0104170004 0 0 ) ( 0 0.0208320003 0 ) ) common/caulk 0 0 0
+( 262144 -262144 0 ) ( 262144 262144 0 ) ( -262144 262144 0 ) ( ( 0 -0.0104170004 -0 ) ( -0.015625 0 -0 ) ) common/caulk 0 0 0
+( 1784 -608 192 ) ( 1840 -608 192 ) ( 1784 -664 192 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0 ) ) common/caulk 0 0 0
+}
+}
+// brush 925
+{
+brushDef
+{
+( 1744 262144 262152 ) ( 1744 -262144 262152 ) ( 1744 -262144 -262136 ) ( ( -0.03125 0 0.000016 ) ( 0 0.0208320003 0.1666560024 ) ) common/caulk 0 0 0
+( 1856 -262144 262152 ) ( 1856 262144 262152 ) ( 1856 262144 -262136 ) ( ( 0.015625 0 0 ) ( 0 0.0052080001 0.0416640006 ) ) common/caulk 0 0 0
+( -262144 -1088 262152 ) ( 262144 -1088 262152 ) ( 262144 -1088 -262136 ) ( ( 0.0208340008 0 0 ) ( 0 0.0208320003 0.1666560024 ) ) common/caulk 0 0 0
+( 262144 -608 262152 ) ( -262144 -608 262152 ) ( -262144 -608 -262136 ) ( ( -0.0104170004 0 0 ) ( 0 0.0208320003 0.1666560024 ) ) common/caulk 0 0 0
+( 262144 262144 200 ) ( 262144 -262144 200 ) ( -262144 -262144 200 ) ( ( 0 0.0104170004 0 ) ( -0.015625 0 0 ) ) common/caulk 0 0 0
+( 1784 -608 192 ) ( 1784 -664 192 ) ( 1840 -608 192 ) ( ( 0.015625 0 0 ) ( 0 0.015625 0 ) ) common/caulk 0 0 0
+}
+}
+// brush 926
+{
+brushDef
+{
+( 1728 262144 262152 ) ( 1728 -262144 262152 ) ( 1728 -262144 -262136 ) ( ( -0.015625 0 0.000008 ) ( 0 0.0104160002 0.0833280012 ) ) blx_wtest3/blx_wt3_surfmetal3 0 0 0
+( 1744 -262144 262152 ) ( 1744 262144 262152 ) ( 1744 262144 -262136 ) ( ( 0.015625 0 0 ) ( 0 0.0052080001 0.0416640006 ) ) common/caulk 0 0 0
+( -262144 -1088 262152 ) ( 262144 -1088 262152 ) ( 262144 -1088 -262136 ) ( ( 0.0208340008 0 0 ) ( 0 0.0208320003 0.1666560024 ) ) common/caulk 0 0 0
+( 262144 -608 262152 ) ( -262144 -608 262152 ) ( -262144 -608 -262136 ) ( ( -0.0104170004 0 0 ) ( 0 0.0208320003 0.1666560024 ) ) common/caulk 0 0 0
+( 262144 262144 200 ) ( 262144 -262144 200 ) ( -262144 -262144 200 ) ( ( 0 0.0052085002 0 ) ( -0.0078125 0 0 ) ) blx_wtest3/blx_wt3_surfmetal3 0 0 0
+( 1784 -608 192 ) ( 1784 -664 192 ) ( 1840 -608 192 ) ( ( 0.0078125 0 0 ) ( 0 0.0078125 0 ) ) blx_wtest3/blx_wt3_surfmetal3 0 0 0
+}
+}
 }
 // entity 1
 {
@@ -15196,7 +15232,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "152 -1512 -192"
 "collisiontype" "object"
 }
@@ -15204,7 +15240,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "400 -560 -128"
 "collisiontype" "none"
 }
@@ -15212,7 +15248,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "232 -1536 -192"
 "collisiontype" "object"
 }
@@ -15220,7 +15256,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "200 -1536 -128"
 "collisiontype" "object"
 }
@@ -15229,7 +15265,7 @@ metal/aluminium
 "classname" "misc_model"
 "spawnflags" "4"
 "modelscale" "0.5"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "296 -1536 -256"
 "collisiontype" "object"
 }
@@ -15238,7 +15274,7 @@ metal/aluminium
 "classname" "misc_model"
 "spawnflags" "4"
 "modelscale" "0.5"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "152 -1424 -256"
 "collisiontype" "object"
 }
@@ -15246,7 +15282,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "152 -1488 -256"
 "collisiontype" "object"
 }
@@ -15254,7 +15290,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "232 -1520 -256"
 "collisiontype" "object"
 }
@@ -15262,7 +15298,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "392 -416 -256"
 "collisiontype" "none"
 }
@@ -15270,7 +15306,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "376 -496 -256"
 "collisiontype" "none"
 }
@@ -15278,7 +15314,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "352 -560 -256"
 "collisiontype" "none"
 }
@@ -15286,7 +15322,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "384 -544 -192"
 "collisiontype" "none"
 }
@@ -15318,7 +15354,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "spawnflags" "4"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "origin" "648.000000 -544.000000 -320.000000"
 "collisiontype" "none"
 }
@@ -19192,6 +19228,7 @@ brushDef
 "origin" "1952.000000 -704.000000 96.000000"
 "prefab" "prefabs/dm16/model_wall5.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 275
 {
@@ -19200,6 +19237,7 @@ brushDef
 "origin" "1952.000000 -928.000000 96.000000"
 "prefab" "prefabs/dm16/model_wall5.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 276
 {
@@ -19208,6 +19246,7 @@ brushDef
 "origin" "384 -224 -160"
 "prefab" "prefabs/dm16/model_wall5.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 277
 {
@@ -19216,6 +19255,7 @@ brushDef
 "origin" "1952.000000 -1056.000000 96.000000"
 "prefab" "prefabs/dm16/model_wall5.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 278
 {
@@ -19240,6 +19280,7 @@ brushDef
 "origin" "1952.000000 -799.999939 96.000000"
 "prefab" "prefabs/dm16/model_wall4.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 281
 {
@@ -19256,6 +19297,7 @@ brushDef
 "origin" "1360.000000 -1712.000000 32.000023"
 "prefab" "prefabs/dm16/model_wall1.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 283
 {
@@ -19264,6 +19306,7 @@ brushDef
 "origin" "416 -1712 96"
 "prefab" "prefabs/dm16/model_wall1.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 284
 {
@@ -19272,6 +19315,7 @@ brushDef
 "origin" "864 -1712 96"
 "prefab" "prefabs/dm16/model_wall1.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 285
 {
@@ -19280,6 +19324,7 @@ brushDef
 "origin" "1088 -1712 96"
 "prefab" "prefabs/dm16/model_wall1.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 286
 {
@@ -19312,6 +19357,7 @@ brushDef
 "origin" "368 -1600 164"
 "prefab" "prefabs/dm16/model_ceiling2.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 290
 {
@@ -19320,6 +19366,7 @@ brushDef
 "origin" "1036 -1662 164"
 "prefab" "prefabs/dm16/model_ceiling1.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 291
 {
@@ -19351,6 +19398,7 @@ brushDef
 "origin" "384 -352 -160"
 "prefab" "prefabs/dm16/model_wall5b.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 295
 {
@@ -19359,6 +19407,7 @@ brushDef
 "origin" "384 -480 -160"
 "prefab" "prefabs/dm16/model_wall5b.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 296
 {
@@ -19412,6 +19461,7 @@ brushDef
 "origin" "320 -256 -15"
 "prefab" "prefabs/dm16/model_ceiling_lamp_single.map"
 "nosolid" "1"
+"forcedetail" "1"
 }
 // entity 303
 {
@@ -19420,4 +19470,5 @@ brushDef
 "origin" "320 -416 -15"
 "prefab" "prefabs/dm16/model_ceiling_lamp_single.map"
 "nosolid" "1"
+"forcedetail" "1"
 }

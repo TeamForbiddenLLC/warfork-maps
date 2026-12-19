@@ -37564,10 +37564,10 @@ brushDef
 // entity 501
 {
 "classname" "misc_prefab"
-"origin" "1804 971 86.5"
+"origin" "1804 971 172.75"
 "prefab" "prefabs/handrails/m_handrail_upwards.map"
-"modelscale" "0.90"
-"collisiontype" "none"
+"modelscale" "0.9"
+"nosolid" "1"
 }
 // entity 502
 {
@@ -37575,6 +37575,7 @@ brushDef
 "origin" "1960 971 56"
 "prefab" "prefabs/handrails/m_handrail_1small.map"
 "modelscale" "0.84"
+"nosolid" "1"
 }
 // entity 503
 {

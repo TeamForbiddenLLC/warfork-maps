@@ -29017,7 +29017,7 @@ concrete/concreteredandwhite
 {
 "classname" "misc_model"
 "origin" "-1321.999756 -3484.000000 34.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 "angle" "15.240360"
 "modelscale" "0.750000"
@@ -29026,7 +29026,7 @@ concrete/concreteredandwhite
 {
 "classname" "misc_model"
 "origin" "-1323.999878 -3471.999512 81.999992"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 "angle" "-6.654370"
 "modelscale" "0.750000"

@@ -11218,75 +11218,75 @@ metal/aluminium
 {
 "classname" "misc_model"
 "origin" "-40.000000 -1512.000000 -192.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "208.000000 -560.000000 -128.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "40.000000 -1536.000000 -192.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "8.000000 -1536.000000 -128.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "104.000000 -1536.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "modelscale" "0.500000"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "-40.000000 -1424.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "modelscale" "0.500000"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "-40.000000 -1488.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "40.000000 -1520.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "200.000000 -416.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "184.000000 -496.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "160.000000 -560.000000 -256.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
 "classname" "misc_model"
 "origin" "192.000000 -544.000000 -192.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {
@@ -11311,7 +11311,7 @@ metal/aluminium
 {
 "classname" "misc_model"
 "origin" "648.000000 -544.000000 -320.000000"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 {

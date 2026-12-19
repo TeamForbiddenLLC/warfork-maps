@@ -53183,7 +53183,7 @@ concrete/concreteclean
 {
 "classname" "misc_model"
 "origin" "-15.1274 5767.47 64"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 "angle" "-5.91504"
 }
@@ -54477,7 +54477,7 @@ concrete/concreteclean
 {
 "classname" "misc_model"
 "origin" "-1312 1896 79"
-"model" "models/mapobjects/wdm2/crate.ase"
+"model" "models/mapobjects/crates/reflycrate.ase"
 "spawnflags" "4"
 }
 // entity 170
