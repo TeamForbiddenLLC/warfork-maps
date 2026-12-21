@@ -19212,6 +19212,7 @@ brushDef
 "angle" "-179.999985"
 "origin" "1952.000000 -1024.000000 96.000000"
 "prefab" "prefabs/dm16/model_wall5.map"
+"nosolid" "1"
 }
 // entity 273
 {

@@ -30851,9 +30851,9 @@ brushDef
 {
 "classname" "misc_model"
 "spawnflags" "68"
-"modelscale" "0.85"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"origin" "448 32 -25"
+"modelscale" "0.71"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"origin" "448.5 32 -48"
 "collisiontype" "none"
 "_color" "0.788235 0.372549 0.235294"
 }
@@ -30881,11 +30881,11 @@ brushDef
 "classname" "misc_model"
 "angles" "12.6237 -6.26204 -1.37376"
 "spawnflags" "68"
-"modelscale" "1.25"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"origin" "-436.002 63.9532 23.0005"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"origin" "-440.002 63.9532 -8.9995"
 "collisiontype" "none"
 "_color" "0.788235 0.372549 0.235294"
+"modelscale" "0.97"
 }
 // entity 211
 {
@@ -30956,11 +30956,11 @@ brushDef
 // entity 218
 {
 "classname" "misc_model"
-"angles" "0 -90 6.57057"
+"angles" "5.09396 -90 2.97549"
 "spawnflags" "68"
 "modelscale" "1.25"
-"model" "models/mapobjects/industrial/crate_dark.obj"
-"origin" "-1012 3180 298"
+"model" "models/mapobjects/crates/metalcrate_dark.obj"
+"origin" "-1014.51 3183.56 297.948"
 "collisiontype" "none"
 }
 // entity 219
@@ -37524,29 +37524,29 @@ brushDef
 {
 "classname" "misc_model"
 "spawnflags" "68"
-"model" "models/mapobjects/industrial/crate_dark.obj"
-"origin" "992 2440 358"
+"model" "models/mapobjects/crates/metalcrate_dark.obj"
+"origin" "992 2440 360"
 "collisiontype" "none"
 "modelscale" "1.25"
 }
 // entity 498
 {
 "classname" "misc_model"
-"angles" "0 -22.1574 6.57057"
+"angles" "0.876736 -22.1409 8.7242"
 "spawnflags" "68"
 "modelscale" "1.25"
-"model" "models/mapobjects/industrial/crate_dark.obj"
-"origin" "-1110.09 3183.6 294"
+"model" "models/mapobjects/crates/metalcrate_dark.obj"
+"origin" "-1110.09 3185.22 296.204"
 "collisiontype" "none"
 }
 // entity 499
 {
 "classname" "misc_model"
-"angles" "4.58498 -22.0028 7.97689"
+"angles" "5.49743 -21.8026 10.2549"
 "spawnflags" "68"
-"modelscale" "2"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"origin" "-1230.11 2931.62 301.997"
+"modelscale" "1.8"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"origin" "-1230 2934.43 246.441"
 "collisiontype" "none"
 "vertexcolor" "0.529412 0.772549 0.639216"
 "_color" "0.529412 0.772549 0.639216"
@@ -37554,11 +37554,11 @@ brushDef
 // entity 500
 {
 "classname" "misc_model"
-"angles" "0 -22.1574 6.57057"
+"angles" "3.08797 -20.6592 9.48583"
 "spawnflags" "68"
-"modelscale" "1.25"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"origin" "-1266.09 2807.6 258"
+"modelscale" "1.15"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"origin" "-1269.28 2810.47 222.313"
 "collisiontype" "none"
 }
 // entity 501
