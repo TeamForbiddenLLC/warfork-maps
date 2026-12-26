@@ -12636,9 +12636,9 @@ brushDef
 // entity 244
 {
 "classname" "misc_model"
-"origin" "80.0083 -215.983 976"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"modelscale" "1.15"
+"origin" "80 -216 944"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"modelscale" "1.0"
 "angle" "35.0456"
 "collisiontype" "none"
 "vertexcolor" "0.831373 0.831373 0.831373"
@@ -12646,9 +12646,9 @@ brushDef
 // entity 245
 {
 "classname" "misc_model"
-"origin" "193.989 -240.009 999"
-"model" "models/mapobjects/industrial/crate_color.obj"
-"modelscale" "2.08"
+"origin" "195 -240 944"
+"model" "models/mapobjects/crates/metalcrate_vc.obj"
+"modelscale" "1.75"
 "angle" "-15"
 "collisiontype" "none"
 "vertexcolor" "0.831373 0.831373 0.831373"
