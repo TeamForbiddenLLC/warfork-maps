@@ -27,17 +27,17 @@
 		}
 	}
 	*MATERIAL	1	{
-		*MATERIAL_NAME	"textures/blx_ca/blx_ca_light"
+		*MATERIAL_NAME	"textures/lights/01bluel"
 		*MATERIAL_CLASS	"Standard"
 		*MATERIAL_DIFFUSE	0.732520	0.893715	1.000000
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/blx_ca/blx_ca_light"
+			*MAP_NAME	"textures/lights/01bluel"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"textures/blx_ca/blx_ca_light"
+			*BITMAP	"textures/lights/01bluel"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}

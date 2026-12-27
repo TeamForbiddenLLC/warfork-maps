@@ -252,17 +252,17 @@
 		}
 	}
 	*MATERIAL	16	{
-		*MATERIAL_NAME	"textures/blx/blx_ultrabright"
+		*MATERIAL_NAME	"textures/lights/panel1"
 		*MATERIAL_CLASS	"Standard"
 		*MATERIAL_DIFFUSE	1.000000	0.989814	0.983008
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/blx/blx_ultrabright"
+			*MAP_NAME	"textures/lights/panel1"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"textures/blx/blx_ultrabright"
+			*BITMAP	"textures/lights/panel1"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}

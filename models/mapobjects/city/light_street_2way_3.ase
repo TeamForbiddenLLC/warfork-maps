@@ -82,7 +82,7 @@
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"..\textures\blx\blx_ultrabright.tga"
+			*BITMAP	"..\textures\lights\panel1.tga"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}

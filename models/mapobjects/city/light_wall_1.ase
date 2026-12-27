@@ -12,17 +12,17 @@
 *MATERIAL_LIST	{
 	*MATERIAL_COUNT	6
 	*MATERIAL	0	{
-		*MATERIAL_NAME	"textures/blx/blx_ultrabright"
+		*MATERIAL_NAME	"textures/lights/panel1"
 		*MATERIAL_CLASS	"Standard"
 		*MATERIAL_DIFFUSE	1.000000	1.000000	1.000000
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/blx/blx_ultrabright"
+			*MAP_NAME	"textures/lights/panel1"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"..\textures\blx\blx_ultrabright.tga"
+			*BITMAP	"..\textures\lights\panel1.tga"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}
