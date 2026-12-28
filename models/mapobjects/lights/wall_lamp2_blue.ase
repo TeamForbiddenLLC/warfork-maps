@@ -42,17 +42,17 @@
 		}
 	}
 	*MATERIAL	2	{
-		*MATERIAL_NAME	"textures/"
+		*MATERIAL_NAME	"tag_light"
 		*MATERIAL_CLASS	"Standard"
 		*MATERIAL_DIFFUSE	1.000000	1.000000	1.000000
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/"
+			*MAP_NAME	"tag_light"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
 			*MAP_TYPE	Screen
-			*BITMAP	"textures/"
+			*BITMAP	"tag_light"
 			*BITMAP_FILTER	Pyramidal
 		}
 	}
