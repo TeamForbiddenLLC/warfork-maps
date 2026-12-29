@@ -12329,7 +12329,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position18"
 "_color" "0.137255 0.290196 0.843137"
 "light" "150"
 "origin" "-360.000000 816.000000 407.000000"
@@ -12338,7 +12337,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position19"
 "_color" "0.137255 0.290196 0.843137"
 "light" "150"
 "origin" "312.000000 800.000000 407.000000"
@@ -12347,7 +12345,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position20"
 "_color" "0.137255 0.290196 0.843137"
 "light" "150"
 "origin" "312.000000 704.000000 407.000000"
@@ -12356,7 +12353,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position21"
 "_color" "0.137255 0.290196 0.843137"
 "light" "250"
 "origin" "504.000000 692.000000 835.000000"
@@ -12423,7 +12419,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position31"
 "_color" "0.5 1 1"
 "light" "175"
 "origin" "224.000000 -624.000000 527.000000"
@@ -12798,7 +12793,6 @@ brushDef
 {
 "classname" "light"
 "radius" "1500"
-"target" "target_position26"
 "_color" "0.137255 0.290196 0.843137"
 "light" "150"
 "origin" "104 -288 1127"
